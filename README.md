@@ -326,7 +326,6 @@ cd ~/neural_spike_hdmi
 
 ## 11. Author Information
 
-* **Sohan Maity** (`523EC0001`) — B.Tech + M.Tech (Dual Degree), ECE (Specialization: VLSI & Microelectronics), IIITDM Kurnool
-* **Pranjal Upadhyay** (`523EC0012`) — B.Tech + M.Tech (Dual Degree), ECE (Specialization: VLSI & Microelectronics), IIITDM Kurnool
+* **Sohan Maity** (`523EC0001`) — B.Tech , ECE (Specialization: VLSI & Microelectronics), IIIT Kurnool
 * **Faculty Advisor:** Dr. Vinay Kumar Tiwari, Department of Electronics and Communication Engineering, IIITDM Kurnool (`EC573: FPGA-Based System Design`)
 * **GitHub:** [@sohan2311](https://github.com/sohan2311)
