@@ -1,0 +1,433 @@
+
+*** Running vivado
+    with args -log gt_hdmi_tx.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source gt_hdmi_tx.tcl
+
+
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source gt_hdmi_tx.tcl -notrace
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: gt_hdmi_tx
+Command: synth_design -top gt_hdmi_tx -part xczu7ev-ffvc1156-2-e -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 15960
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 2110.004 ; gain = 386.516
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'gt_hdmi_tx' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gt_hdmi_tx_gtwizard_top' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_gtwizard_top.v:173]
+INFO: [Synth 8-6157] synthesizing module 'gt_hdmi_tx_gtwizard_gthe4' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_gtwizard_gthe4.v:141]
+INFO: [Synth 8-6157] synthesizing module 'gt_hdmi_tx_gthe4_common_wrapper' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_gthe4_common_wrapper.v:56]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_gthe4_common' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gtwizard_ultrascale_v1_7_gthe4_common.v:53]
+INFO: [Synth 8-6157] synthesizing module 'GTHE4_COMMON' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:46637]
+INFO: [Synth 8-6155] done synthesizing module 'GTHE4_COMMON' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:46637]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_gthe4_common' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gtwizard_ultrascale_v1_7_gthe4_common.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gt_hdmi_tx_gthe4_common_wrapper' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_gthe4_common_wrapper.v:56]
+INFO: [Synth 8-6157] synthesizing module 'gt_hdmi_tx_gthe4_channel_wrapper' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_gthe4_channel_wrapper.v:56]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_gthe4_channel' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gtwizard_ultrascale_v1_7_gthe4_channel.v:53]
+INFO: [Synth 8-6157] synthesizing module 'GTHE4_CHANNEL' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:45445]
+INFO: [Synth 8-6155] done synthesizing module 'GTHE4_CHANNEL' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:45445]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_gthe4_channel' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gtwizard_ultrascale_v1_7_gthe4_channel.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gt_hdmi_tx_gthe4_channel_wrapper' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_gthe4_channel_wrapper.v:56]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_gthe4_delay_powergood' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gthe4_delay_powergood.v:53]
+INFO: [Synth 8-226] default block is never used [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gthe4_delay_powergood.v:136]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_gthe4_delay_powergood' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gthe4_delay_powergood.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_userclk_tx' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_userclk_tx.v:53]
+INFO: [Synth 8-6157] synthesizing module 'BUFG_GT' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:2127]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG_GT' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:2127]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_userclk_tx' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_userclk_tx.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_userclk_rx' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_userclk_rx.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_userclk_rx' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_userclk_rx.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_bit_synchronizer' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_bit_sync.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_bit_synchronizer' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_bit_sync.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_reset' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_reset.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_reset_synchronizer' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_reset_sync.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_reset_synchronizer' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_reset_sync.v:53]
+INFO: [Synth 8-155] case statement is not full and has no default [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_reset.v:162]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_reset_inv_synchronizer' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_reset_inv_sync.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_reset_inv_synchronizer' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_reset_inv_sync.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_reset' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_reset.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_userdata_tx' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_userdata_tx.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_userdata_tx' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_userdata_tx.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_userdata_rx.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/hdl/gtwizard_ultrascale_v1_7_gtwiz_userdata_rx.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'gt_hdmi_tx_gtwizard_gthe4' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_gtwizard_gthe4.v:141]
+INFO: [Synth 8-6155] done synthesizing module 'gt_hdmi_tx_gtwizard_top' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_gtwizard_top.v:173]
+INFO: [Synth 8-6155] done synthesizing module 'gt_hdmi_tx' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx.v:53]
+WARNING: [Synth 8-7129] Port rxdata_in[383] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[382] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[381] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[380] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[379] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[378] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[377] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[376] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[375] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[374] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[373] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[372] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[371] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[370] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[369] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[368] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[367] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[366] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[365] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[364] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[363] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[362] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[361] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[360] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[359] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[358] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[357] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[356] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[355] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[354] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[353] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[352] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[351] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[350] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[349] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[348] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[347] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[346] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[345] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[344] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[343] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[342] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[341] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[340] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[339] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[338] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[337] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[336] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[335] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[334] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[333] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[332] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[331] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[330] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[329] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[328] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[327] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[326] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[325] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[324] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[323] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[322] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[321] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[320] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[319] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[318] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[317] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[316] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[315] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[314] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[313] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[312] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[311] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[310] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[309] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[308] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[307] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[306] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[305] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[304] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[303] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[302] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[301] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[300] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[299] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[298] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[297] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[296] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[295] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[294] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[293] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[292] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[291] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[290] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[289] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[288] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[287] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[286] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[285] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rxdata_in[284] in module gtwizard_ultrascale_v1_7_17_gtwiz_userdata_rx is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:12 . Memory (MB): peak = 2250.500 ; gain = 527.012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:12 . Memory (MB): peak = 2267.438 ; gain = 543.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:12 . Memory (MB): peak = 2267.438 ; gain = 543.949
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 2279.445 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx_ooc.xdc] for cell 'inst'
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx.xdc] for cell 'inst'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx.xdc] for cell 'inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/synth/gt_hdmi_tx.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/gt_hdmi_tx_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/gt_hdmi_tx_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Parsing XDC File [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/gt_hdmi_tx_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/gt_hdmi_tx_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2372.785 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+The system cannot find the path specified.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.053 . Memory (MB): peak = 2372.785 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:25 . Memory (MB): peak = 2372.785 ; gain = 649.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:25 . Memory (MB): peak = 2372.785 ; gain = 649.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/gt_hdmi_tx_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:25 . Memory (MB): peak = 2372.785 ; gain = 649.297
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'sm_reset_all_reg' in module 'gtwizard_ultrascale_v1_7_17_gtwiz_reset'
+INFO: [Synth 8-802] inferred FSM for state register 'sm_reset_tx_reg' in module 'gtwizard_ultrascale_v1_7_17_gtwiz_reset'
+INFO: [Synth 8-802] inferred FSM for state register 'sm_reset_rx_reg' in module 'gtwizard_ultrascale_v1_7_17_gtwiz_reset'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+      ST_RESET_TX_BRANCH |                              000 |                              000
+         ST_RESET_TX_PLL |                              001 |                              001
+    ST_RESET_TX_DATAPATH |                              010 |                              010
+   ST_RESET_TX_WAIT_LOCK |                              011 |                              011
+ST_RESET_TX_WAIT_USERRDY |                              100 |                              100
+ST_RESET_TX_WAIT_RESETDONE |                              101 |                              101
+        ST_RESET_TX_IDLE |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sm_reset_tx_reg' using encoding 'sequential' in module 'gtwizard_ultrascale_v1_7_17_gtwiz_reset'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+      ST_RESET_RX_BRANCH |                              000 |                              000
+         ST_RESET_RX_PLL |                              001 |                              001
+    ST_RESET_RX_DATAPATH |                              010 |                              010
+   ST_RESET_RX_WAIT_LOCK |                              011 |                              011
+    ST_RESET_RX_WAIT_CDR |                              100 |                              100
+ST_RESET_RX_WAIT_USERRDY |                              101 |                              101
+ST_RESET_RX_WAIT_RESETDONE |                              110 |                              110
+        ST_RESET_RX_IDLE |                              111 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sm_reset_rx_reg' using encoding 'sequential' in module 'gtwizard_ultrascale_v1_7_17_gtwiz_reset'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+     ST_RESET_ALL_BRANCH |                              000 |                              001
+     ST_RESET_ALL_TX_PLL |                              001 |                              010
+ST_RESET_ALL_TX_PLL_WAIT |                              010 |                              011
+      ST_RESET_ALL_RX_DP |                              011 |                              100
+     ST_RESET_ALL_RX_PLL |                              100 |                              101
+    ST_RESET_ALL_RX_WAIT |                              101 |                              110
+                  iSTATE |                              110 |                              111
+       ST_RESET_ALL_INIT |                              111 |                              000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sm_reset_all_reg' using encoding 'sequential' in module 'gtwizard_ultrascale_v1_7_17_gtwiz_reset'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:26 . Memory (MB): peak = 2372.785 ; gain = 649.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 3     
++---Registers : 
+	               10 Bit    Registers := 2     
+	                9 Bit    Registers := 3     
+	                5 Bit    Registers := 3     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 164   
++---Muxes : 
+	   2 Input    9 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 10    
+	   7 Input    3 Bit        Muxes := 2     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 14    
+	   7 Input    1 Bit        Muxes := 13    
+	   8 Input    1 Bit        Muxes := 26    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:27 . Memory (MB): peak = 2372.785 ; gain = 649.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:41 . Memory (MB): peak = 2801.461 ; gain = 1077.973
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:41 . Memory (MB): peak = 2820.719 ; gain = 1097.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:41 . Memory (MB): peak = 2831.594 ; gain = 1108.105
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:27 ; elapsed = 00:00:44 . Memory (MB): peak = 2838.078 ; gain = 1114.590
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:27 ; elapsed = 00:00:44 . Memory (MB): peak = 2838.078 ; gain = 1114.590
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:27 ; elapsed = 00:00:44 . Memory (MB): peak = 2838.078 ; gain = 1114.590
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:27 ; elapsed = 00:00:44 . Memory (MB): peak = 2838.078 ; gain = 1114.590
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:27 ; elapsed = 00:00:44 . Memory (MB): peak = 2838.078 ; gain = 1114.590
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:27 ; elapsed = 00:00:44 . Memory (MB): peak = 2838.078 ; gain = 1114.590
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------------+------+
+|      |Cell          |Count |
++------+--------------+------+
+|1     |BUFG_GT       |     2|
+|2     |CARRY8        |     4|
+|3     |GTHE4_CHANNEL |     3|
+|4     |GTHE4_COMMON  |     1|
+|5     |LUT1          |    24|
+|6     |LUT2          |    17|
+|7     |LUT3          |    26|
+|8     |LUT4          |    19|
+|9     |LUT5          |    25|
+|10    |LUT6          |    28|
+|11    |MUXF7         |     1|
+|12    |FDCE          |    32|
+|13    |FDPE          |    40|
+|14    |FDRE          |   192|
+|15    |FDSE          |     6|
++------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:27 ; elapsed = 00:00:44 . Memory (MB): peak = 2838.078 ; gain = 1114.590
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 916 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:35 . Memory (MB): peak = 2838.078 ; gain = 1009.242
+Synthesis Optimization Complete : Time (s): cpu = 00:00:27 ; elapsed = 00:00:44 . Memory (MB): peak = 2838.078 ; gain = 1114.590
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 2838.078 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-441] Inserted BUFG_GT_SYNC inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/BUFG_GT_SYNC for BUFG_GT inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gen_gtwiz_userclk_rx_main.bufg_gt_usrclk_inst
+INFO: [Opt 31-441] Inserted BUFG_GT_SYNC inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/BUFG_GT_SYNC_1 for BUFG_GT inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2878.062 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+The system cannot find the path specified.
+Synth Design complete | Checksum: 6b20fb33
+INFO: [Common 17-83] Releasing license: Synthesis
+68 Infos, 101 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:32 ; elapsed = 00:01:04 . Memory (MB): peak = 2878.062 ; gain = 2259.500
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2878.062 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/gt_hdmi_tx_synth_1/gt_hdmi_tx.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP gt_hdmi_tx, cache-ID = 0716e5f581f3f1d5
+INFO: [Coretcl 2-1174] Renamed 34 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2878.062 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/gt_hdmi_tx_synth_1/gt_hdmi_tx.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file gt_hdmi_tx_utilization_synth.rpt -pb gt_hdmi_tx_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Nov 14 18:22:04 2026...

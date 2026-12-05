@@ -1,0 +1,9 @@
+//arch = zynqmp; split = false; format = BIN
+the_ROM_image:
+{
+    [fsbl_config] a53_x64
+    [bootloader] d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/output/fsbl.elf
+    [pmufw_image] d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/output/pmufw.elf
+    [destination_device = pl] d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/output/neural_spike_dp.bit
+    [destination_cpu = a53-0] d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/output/dp_live_app.elf
+}

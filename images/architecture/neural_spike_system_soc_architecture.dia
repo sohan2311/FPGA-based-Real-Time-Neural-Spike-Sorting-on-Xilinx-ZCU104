@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<dia:diagram xmlns:dia="http://www.lysator.liu.se/~alla/dia/">
+  <dia:diagramdata>
+    <dia:attribute name="background">
+      <dia:color val="#ffffff"/>
+    </dia:attribute>
+  </dia:diagramdata>
+  <dia:layer name="Architecture" visible="true" active="true">
+    <dia:object type="Standard - Box" version="0" id="O0">
+      <dia:attribute name="obj_pos">
+        <dia:point val="2.50,5.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="105.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="28.00"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#475569"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#FAFCFF"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+      <dia:attribute name="line_style">
+        <dia:enum val="1"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O0_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="3.00,6.20"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#(a) End-to-End Hardware-Software Co-Design &amp; Dual-Monitor Signal Flow#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O1">
+      <dia:attribute name="obj_pos">
+        <dia:point val="4.50,9.25"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="16.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#8A5A12"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#FFF5E4"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O1_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="12.75,12.88"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#11 Benchmark Datasets
+Quiroga Easy/Diff, Cortical L5,
+CA1 Burst, Epilepsy, Baseline
+4-ch x 4,096 frames @ 30 kSps#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O2">
+      <dia:attribute name="obj_pos">
+        <dia:point val="4.50,19.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="16.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#2B5B84"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#E8F1FA"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O2_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="12.75,22.62"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#ARM Cortex-A53 (PYNQ OS)
+pynq_run.py + Lite-OS v2.0 C
+USB Mouse evdev (J96 Port)
+ARGB1555 DDR4 UI Overlay#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O3">
+      <dia:attribute name="obj_pos">
+        <dia:point val="26.50,9.25"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="18.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#246A47"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#E7F5EE"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O3_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="35.50,12.88"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#AXI Dataset Controller
+axi_dataset_ctrl (0x8000_0000)
+64 KB Dual-Clock BRAM (Banks A/B)
+30 kSps Pacer &amp; Built-in MUX#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O4">
+      <dia:attribute name="obj_pos">
+        <dia:point val="26.50,19.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="18.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#18646B"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#E6F6F7"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O4_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="35.50,22.62"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#AXI4 DDR4 FB Overlay
+axi_fb_overlay (S_AXI_HP0_FPD)
+64-bit AXI4 Read Master (14,400 bursts)
+Alpha Bit[15] Key + 16x16 Cursor#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O5">
+      <dia:attribute name="obj_pos">
+        <dia:point val="49.50,9.25"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="21.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="8.75"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#533A82"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#F1ECFA"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O5_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="60.00,13.62"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#5-Stage Spike-Sorting PL Core
+spike_sort_pipeline @ 148.5 MHz
+63-Tap FIR -&gt; NEO -&gt; 32-pt Window
+-&gt; 3D PCA ROM -&gt; K=3 L1 Clustering
+Output: U1 (FS), U2 (RS), U3 (IB)#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O6">
+      <dia:attribute name="obj_pos">
+        <dia:point val="49.50,20.75"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="21.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#2B5B84"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#E8F1FA"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O6_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="60.00,24.38"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#720p60 Dashboard &amp; Compositor
+hdmi_timing_gen + dashboard_renderer
+Strip Chart, PCA Scatter, Firing Bars, HUD
+Alpha-Blended with PS Lite-OS GUI#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O7">
+      <dia:attribute name="obj_pos">
+        <dia:point val="76.00,9.25"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="14.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#8C2D3B"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#FCECEE"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O7_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="83.25,12.88"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#AD2 Instrumentation Pins
+PMOD0 / FMC Telemetry Export
+spike_flag, valid, id[1:0]
+event_cnt[3:0], dac_pwm#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O8">
+      <dia:attribute name="obj_pos">
+        <dia:point val="76.00,20.75"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="14.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#344054"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#F2F4F7"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O8_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="83.25,24.38"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#GTH TMDS HDMI TX
+3x TMDS 8b/10b Encoders
+3x GTHE4 (742.5 Mb/s/lane)
+IDT 8T49N241 + TI DP159#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O9">
+      <dia:attribute name="obj_pos">
+        <dia:point val="94.00,9.25"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="11.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#8A5A12"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#FFF5E4"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O9_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="99.75,12.88"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#Monitor 2: AD2
+Analog Discovery 2
+WaveForms Scope +
+100 MS/s Logic Analyzer#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O10">
+      <dia:attribute name="obj_pos">
+        <dia:point val="94.00,20.75"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="11.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#246A47"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#E7F5EE"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O10_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="99.75,24.38"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#Monitor 1: HDMI
+1280x720 @ 60 Hz
+Live Neural Dashboard
++ 4-Page Lite-OS GUI#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O11">
+      <dia:attribute name="poly_points">
+        <dia:point val="21.00,12.75"/>
+        <dia:point val="26.50,12.75"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O12">
+      <dia:attribute name="poly_points">
+        <dia:point val="21.00,22.60"/>
+        <dia:point val="26.50,22.60"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O13">
+      <dia:attribute name="poly_points">
+        <dia:point val="12.75,19.00"/>
+        <dia:point val="12.75,16.50"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O14">
+      <dia:attribute name="poly_points">
+        <dia:point val="44.50,12.75"/>
+        <dia:point val="49.50,12.75"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O15">
+      <dia:attribute name="poly_points">
+        <dia:point val="60.00,18.00"/>
+        <dia:point val="60.00,20.75"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O16">
+      <dia:attribute name="poly_points">
+        <dia:point val="44.50,23.25"/>
+        <dia:point val="49.50,23.25"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O17">
+      <dia:attribute name="poly_points">
+        <dia:point val="70.50,12.75"/>
+        <dia:point val="76.00,12.75"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O18">
+      <dia:attribute name="poly_points">
+        <dia:point val="70.50,24.40"/>
+        <dia:point val="76.00,24.40"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O19">
+      <dia:attribute name="poly_points">
+        <dia:point val="90.50,12.75"/>
+        <dia:point val="94.00,12.75"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O20">
+      <dia:attribute name="poly_points">
+        <dia:point val="90.50,24.40"/>
+        <dia:point val="94.00,24.40"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O21">
+      <dia:attribute name="obj_pos">
+        <dia:point val="2.50,35.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="105.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="31.00"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#475569"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#FAFBFC"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+      <dia:attribute name="line_style">
+        <dia:enum val="1"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O21_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="3.00,36.20"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#(b) Zynq UltraScale+ MPSoC PS8 - PL Interconnect &amp; Clocking Architecture (zcu104_hdmi_top)#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O22">
+      <dia:attribute name="obj_pos">
+        <dia:point val="5.00,39.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="21.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="24.50"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#344054"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#F2F4F7"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O22_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="15.50,51.75"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#Zynq UltraScale+ PS8
+Quad ARM Cortex-A53 (Ubuntu PYNQ)
+
+M_AXI_HPM0_FPD (100 MHz)
+S_AXI_HP0_FPD (64-bit DDR4)
+
+pl_clk0 = 100.000 MHz
+pl_clk1 =  25.000 MHz
+pl_resetn0 (Active Low)#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O23">
+      <dia:attribute name="obj_pos">
+        <dia:point val="32.00,39.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="14.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="7.75"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#2B5B84"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#E8F1FA"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O23_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="39.00,43.38"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#AXI Interconnect
+axi_periph + rst_ps8_0_100M
+3-Way AXI4-Lite Crossbar
+100 MHz System Domain#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O24">
+      <dia:attribute name="obj_pos">
+        <dia:point val="52.00,38.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="17.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="5.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#8A5A12"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#FFF5E4"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O24_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="60.75,40.62"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#fmch_axi_iic (AXI IIC)
+I2C Config Bus -&gt; FMC / HDMI
+IDT 8T49N241 (0x6C) + DP159 (0x5C)#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O25">
+      <dia:attribute name="obj_pos">
+        <dia:point val="52.00,44.25"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="17.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="5.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#246A47"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#E7F5EE"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O25_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="60.75,46.88"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#hdmi_ctrl_gpio (AXI GPIO)
+hdmi_ctrl_o[3:0] (GTH / IDT Reset)
+hdmi_stat_i[3:0] (LOL, HPD, Lock)#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O26">
+      <dia:attribute name="obj_pos">
+        <dia:point val="52.00,50.75"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="17.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="6.25"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#533A82"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#F1ECFA"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O26_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="60.75,53.88"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#axi_dataset_ctrl (Slave)
+0x8000_0000..0x8000_FFFF (64 KB)
+Control, Telemetry &amp; BRAM Banks#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O27">
+      <dia:attribute name="obj_pos">
+        <dia:point val="32.00,58.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="17.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="6.00"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#18646B"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#E6F6F7"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O27_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="40.75,61.50"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#axi_fb_overlay (Master)
+64-bit AXI4 Read Master -&gt; HP0
+XPM Async FIFO (100 -&gt; 74.25 MHz)#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O28">
+      <dia:attribute name="obj_pos">
+        <dia:point val="75.50,39.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="29.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="11.00"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#533A82"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#F1ECFA"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O28_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="90.00,45.00"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#neural_spike_top (PL Core @ 148.5 MHz / 74.25 MHz)
+MMCME4_BASE: 100 MHz -&gt; VCO 1485 MHz -&gt; 148.5 MHz clk_proc
+spike_sort_pipeline (4-ch FIR, NEO, Align, PCA, Cluster)
+dashboard_renderer (4-panel 720p60 PL graphics)#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O29">
+      <dia:attribute name="obj_pos">
+        <dia:point val="75.50,53.50"/>
+      </dia:attribute>
+      <dia:attribute name="elem_width">
+        <dia:real val="29.00"/>
+      </dia:attribute>
+      <dia:attribute name="elem_height">
+        <dia:real val="10.50"/>
+      </dia:attribute>
+      <dia:attribute name="border_color">
+        <dia:color val="#8C2D3B"/>
+      </dia:attribute>
+      <dia:attribute name="inner_color">
+        <dia:color val="#FCECEE"/>
+      </dia:attribute>
+      <dia:attribute name="show_background">
+        <dia:boolean val="true"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O29_t">
+      <dia:attribute name="obj_pos">
+        <dia:point val="90.00,58.75"/>
+      </dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string">
+            <dia:string>#hdmi_gth_tx &amp; Board Clocks
+TX_REFCLK (148.5 MHz) -&gt; QPLL0 (5.94 GHz) -&gt; 37.125 MHz usrclk2
+TX MMCM -&gt; clk_tmds_pix (74.25 MHz) + ODDRE1 HDMI_TX_CLK
+3x tmds_encoder + XPM Gearbox FIFO -&gt; HDMI_TX_DAT_P/N[2:0]#</dia:string>
+          </dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O30">
+      <dia:attribute name="poly_points">
+        <dia:point val="26.00,43.40"/>
+        <dia:point val="32.00,43.40"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O31">
+      <dia:attribute name="poly_points">
+        <dia:point val="46.00,40.75"/>
+        <dia:point val="52.00,40.75"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O32">
+      <dia:attribute name="poly_points">
+        <dia:point val="46.00,43.40"/>
+        <dia:point val="49.00,43.40"/>
+        <dia:point val="49.00,46.90"/>
+        <dia:point val="52.00,46.90"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O33">
+      <dia:attribute name="poly_points">
+        <dia:point val="46.00,45.50"/>
+        <dia:point val="48.00,45.50"/>
+        <dia:point val="48.00,53.75"/>
+        <dia:point val="52.00,53.75"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O34">
+      <dia:attribute name="poly_points">
+        <dia:point val="32.00,61.50"/>
+        <dia:point val="26.00,61.50"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O35">
+      <dia:attribute name="poly_points">
+        <dia:point val="69.50,53.75"/>
+        <dia:point val="72.50,53.75"/>
+        <dia:point val="72.50,46.50"/>
+        <dia:point val="75.50,46.50"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O36">
+      <dia:attribute name="poly_points">
+        <dia:point val="49.50,61.50"/>
+        <dia:point val="75.50,61.50"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O37">
+      <dia:attribute name="poly_points">
+        <dia:point val="90.00,50.50"/>
+        <dia:point val="90.00,53.50"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O38">
+      <dia:attribute name="poly_points">
+        <dia:point val="69.50,46.90"/>
+        <dia:point val="73.50,46.90"/>
+        <dia:point val="73.50,56.50"/>
+        <dia:point val="75.50,56.50"/>
+      </dia:attribute>
+      <dia:attribute name="line_color">
+        <dia:color val="#334155"/>
+      </dia:attribute>
+      <dia:attribute name="end_arrow">
+        <dia:enum val="22"/>
+      </dia:attribute>
+    </dia:object>
+  </dia:layer>
+</dia:diagram>

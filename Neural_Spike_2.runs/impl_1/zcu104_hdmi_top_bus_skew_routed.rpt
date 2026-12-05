@@ -1,0 +1,647 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date              : Mon Nov 16 13:07:42 2026
+| Host              : DESKTOP-1F5G67C running 64-bit major release  (build 9200)
+| Command           : report_bus_skew -warn_on_violation -file zcu104_hdmi_top_bus_skew_routed.rpt -pb zcu104_hdmi_top_bus_skew_routed.pb -rpx zcu104_hdmi_top_bus_skew_routed.rpx
+| Design            : zcu104_hdmi_top
+| Device            : xczu7ev-ffvc1156
+| Speed File        : -2  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : E
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+Table of Contents
+-----------------
+1. Bus Skew Report Summary
+2. Bus Skew Report Per Constraint
+
+1. Bus Skew Report Summary
+--------------------------
+
+Id  Position  From                            To                              Corner  Requirement(ns)  Actual(ns)  Slack(ns)
+--  --------  ------------------------------  ------------------------------  ------  ---------------  ----------  ---------
+1   31        [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[4]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[5]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[6]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[7]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[8]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[9]}]]
+                                              [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][4]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][5]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][6]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][7]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][9]}]]
+                                                                              Slow             10.000       0.538      9.462
+2   33        [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[0]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[4]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[5]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[6]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[7]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[8]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[9]}]]
+                                              [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][4]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][5]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][6]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][8]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][9]}]]
+                                                                              Slow             10.000       0.504      9.496
+3   37        [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[0]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[10]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[1]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[2]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[3]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[4]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[5]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[6]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[7]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[8]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[9]}]]
+                                              [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][0]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][10]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][1]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][2]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][3]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][4]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][5]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][6]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][7]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][8]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][9]}]]
+                                                                              Slow             10.000       0.645      9.355
+4   39        [get_cells [list {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]}]]
+                                              [get_cells [list {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]}]]
+                                                                              Slow             13.468       0.130     13.338
+5   41        [get_cells [list {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[0]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]}]]
+                                              [get_cells [list {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]}]]
+                                                                              Slow             13.468       0.159     13.309
+
+
+2. Bus Skew Report Per Constraint
+---------------------------------
+
+Id: 1
+set_bus_skew -from [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[4]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[5]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[6]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[7]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[8]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[9]}]] -to [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][4]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][5]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][6]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][7]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][9]}]] 10.000
+Requirement: 10.000ns
+Endpoints: 10
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_tmds_pix_unbuf    clk_pl_0              u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+                                                                            u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][9]/D
+                                                                                                            Slow         0.538      9.462
+
+
+Slack (MET) :             9.462ns  (requirement - actual skew)
+  Endpoint Source:        u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Endpoint Destination:   u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0)
+  Reference Source:       u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[9]/C
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Reference Destination:  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][9]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -0.676ns
+  Reference Relative Delay:  -1.125ns
+  Relative CRPR:             -0.089ns
+  Actual Bus Skew:            0.538ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.113     0.113    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.130     0.243 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.556     0.799    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -2.432    -1.633 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.245    -1.388    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028    -1.360 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         2.033     0.673    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_clk
+    SLICE_X52Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y84         FDRE (Prop_GFF2_SLICEL_C_Q)
+                                                      0.081     0.754 r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]/Q
+                         net (fo=1, routed)           0.399     1.153    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/async_path[1]
+    SLICE_X52Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.143     0.143    u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y89        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.025     0.168 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y2 (CLOCK_ROOT)    net (fo=2137, routed)        1.636     1.804    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_clk
+    SLICE_X52Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/C
+                         clock pessimism              0.000     1.804    
+    SLICE_X52Y84         FDRE (Setup_CFF2_SLICEL_C_D)
+                                                      0.025     1.829    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           1.153    
+                         clock arrival                          1.829    
+  -------------------------------------------------------------------
+                         relative delay                        -0.676    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.099     0.099    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.114     0.213 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.497     0.710    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -1.899    -1.189 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.215    -0.974    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    -0.950 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         1.815     0.865    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_clk
+    SLICE_X51Y78         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[9]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y78         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.059     0.924 r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[9]/Q
+                         net (fo=1, routed)           0.094     1.018    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/async_path[9]
+    SLICE_X51Y78         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.180     0.180    u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y89        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.028     0.208 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y2 (CLOCK_ROOT)    net (fo=2137, routed)        1.873     2.081    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_clk
+    SLICE_X51Y78         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][9]/C
+                         clock pessimism              0.000     2.081    
+    SLICE_X51Y78         FDRE (Hold_DFF2_SLICEL_C_D)
+                                                      0.062     2.143    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][9]
+  -------------------------------------------------------------------
+                         data arrival                           1.018    
+                         clock arrival                          2.143    
+  -------------------------------------------------------------------
+                         relative delay                        -1.125    
+
+
+
+Id: 2
+set_bus_skew -from [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[0]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[4]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[5]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[6]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[7]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[8]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[9]}]] -to [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][4]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][5]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][6]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][8]} {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][9]}]] 10.000
+Requirement: 10.000ns
+Endpoints: 10
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_pl_0              clk_tmds_pix_unbuf    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]/D
+                                                                            u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+                                                                                                            Slow         0.504      9.496
+
+
+Slack (MET) :             9.496ns  (requirement - actual skew)
+  Endpoint Source:        u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[7]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0)
+  Endpoint Destination:   u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]/D
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Reference Source:       u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0)
+  Reference Destination:  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:    1.642ns
+  Reference Relative Delay:   1.227ns
+  Relative CRPR:             -0.089ns
+  Actual Bus Skew:            0.504ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.180     0.180    u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y89        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.028     0.208 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y2 (CLOCK_ROOT)    net (fo=2137, routed)        1.849     2.057    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_clk
+    SLICE_X54Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[7]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X54Y84         FDRE (Prop_DFF2_SLICEM_C_Q)
+                                                      0.080     2.137 r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[7]/Q
+                         net (fo=1, routed)           0.395     2.532    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/async_path[7]
+    SLICE_X54Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.099     0.099    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.114     0.213 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.497     0.710    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -1.899    -1.189 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.215    -0.974    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    -0.950 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         1.815     0.865    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_clk
+    SLICE_X54Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]/C
+                         clock pessimism              0.000     0.865    
+    SLICE_X54Y84         FDRE (Setup_FFF2_SLICEM_C_D)
+                                                      0.025     0.890    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]
+  -------------------------------------------------------------------
+                         data arrival                           2.532    
+                         clock arrival                          0.890    
+  -------------------------------------------------------------------
+                         relative delay                         1.642    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.143     0.143    u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y89        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.025     0.168 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y2 (CLOCK_ROOT)    net (fo=2137, routed)        1.639     1.807    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_clk
+    SLICE_X52Y82         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y82         FDRE (Prop_DFF_SLICEL_C_Q)
+                                                      0.059     1.866 r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]/Q
+                         net (fo=1, routed)           0.099     1.965    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/async_path[1]
+    SLICE_X52Y82         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.113     0.113    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.130     0.243 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.556     0.799    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -2.432    -1.633 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.245    -1.388    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028    -1.360 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         2.036     0.676    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_clk
+    SLICE_X52Y82         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/C
+                         clock pessimism              0.000     0.676    
+    SLICE_X52Y82         FDRE (Hold_HFF2_SLICEL_C_D)
+                                                      0.062     0.738    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           1.965    
+                         clock arrival                          0.738    
+  -------------------------------------------------------------------
+                         relative delay                         1.227    
+
+
+
+Id: 3
+set_bus_skew -from [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[0]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[10]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[1]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[2]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[3]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[4]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[5]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[6]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[7]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[8]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[9]}]] -to [get_cells [list {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][0]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][10]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][1]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][2]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][3]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][4]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][5]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][6]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][7]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][8]} \
+          {u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][9]}]] 10.000
+Requirement: 10.000ns
+Endpoints: 11
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_tmds_pix_unbuf    clk_pl_0              u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][2]/D
+                                                                            u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][9]/D
+                                                                                                            Slow         0.645      9.355
+
+
+Slack (MET) :             9.355ns  (requirement - actual skew)
+  Endpoint Source:        u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Endpoint Destination:   u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][2]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0)
+  Reference Source:       u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[9]/C
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Reference Destination:  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][9]/D
+                            (rising edge-triggered cell FDRE clocked by clk_pl_0)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -0.576ns
+  Reference Relative Delay:  -1.133ns
+  Relative CRPR:             -0.089ns
+  Actual Bus Skew:            0.645ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.113     0.113    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.130     0.243 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.556     0.799    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -2.432    -1.633 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.245    -1.388    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028    -1.360 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         2.033     0.673    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_clk
+    SLICE_X52Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y84         FDRE (Prop_HFF_SLICEL_C_Q)
+                                                      0.079     0.752 r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[2]/Q
+                         net (fo=1, routed)           0.503     1.255    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/async_path[2]
+    SLICE_X51Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.143     0.143    u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y89        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.025     0.168 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y2 (CLOCK_ROOT)    net (fo=2137, routed)        1.638     1.806    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_clk
+    SLICE_X51Y84         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][2]/C
+                         clock pessimism              0.000     1.806    
+    SLICE_X51Y84         FDRE (Setup_DFF2_SLICEL_C_D)
+                                                      0.025     1.831    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][2]
+  -------------------------------------------------------------------
+                         data arrival                           1.255    
+                         clock arrival                          1.831    
+  -------------------------------------------------------------------
+                         relative delay                        -0.576    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.099     0.099    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.114     0.213 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.497     0.710    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -1.899    -1.189 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.215    -0.974    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    -0.950 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         1.808     0.858    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_clk
+    SLICE_X53Y87         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[9]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X53Y87         FDRE (Prop_DFF2_SLICEM_C_Q)
+                                                      0.061     0.919 r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/src_gray_ff_reg[9]/Q
+                         net (fo=1, routed)           0.072     0.991    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/async_path[9]
+    SLICE_X52Y87         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_pl_0 rise edge)
+                                                      0.000     0.000 r  
+    PS8_X0Y0             PS8                          0.000     0.000 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/PS8_i/PLCLK[0]
+                         net (fo=1, routed)           0.180     0.180    u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]
+    BUFG_PS_X0Y89        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                      0.028     0.208 r  u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+    X1Y2 (CLOCK_ROOT)    net (fo=2137, routed)        1.853     2.061    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_clk
+    SLICE_X52Y87         FDRE                                         r  u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][9]/C
+                         clock pessimism              0.000     2.061    
+    SLICE_X52Y87         FDRE (Hold_GFF2_SLICEL_C_D)
+                                                      0.062     2.123    u_fb_overlay/u_fb_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst/dest_graysync_ff_reg[0][9]
+  -------------------------------------------------------------------
+                         data arrival                           0.991    
+                         clock arrival                          2.123    
+  -------------------------------------------------------------------
+                         relative delay                        -1.133    
+
+
+
+Id: 4
+set_bus_skew -from [get_cells [list {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]}]] -to [get_cells [list {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]}]] 13.468
+Requirement: 13.468ns
+Endpoints: 4
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+gtwiz_userclk_tx_srcclk_out[0]
+                      clk_tmds_pix_unbuf    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+                                                                            u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]/D
+                                                                                                            Slow         0.130     13.338
+
+
+Slack (MET) :             13.338ns  (requirement - actual skew)
+  Endpoint Source:        u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by gtwiz_userclk_tx_srcclk_out[0])
+  Endpoint Destination:   u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Reference Source:       u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by gtwiz_userclk_tx_srcclk_out[0])
+  Reference Destination:  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]/D
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            13.468ns
+  Endpoint Relative Delay:   -0.039ns
+  Reference Relative Delay:  -0.223ns
+  Relative CRPR:              0.055ns
+  Actual Bus Skew:            0.130ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock gtwiz_userclk_tx_srcclk_out[0] rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.113     0.113    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.130     0.243 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+    X3Y4 (CLOCK_ROOT)    net (fo=234, routed)         0.548     0.791    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_clk
+    SLICE_X108Y263       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X108Y263       FDRE (Prop_HFF2_SLICEL_C_Q)
+                                                      0.080     0.871 r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]/Q
+                         net (fo=1, routed)           0.294     1.165    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/async_path[2]
+    SLICE_X108Y263       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.099     0.099    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.114     0.213 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.497     0.710    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -1.899    -1.189 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.215    -0.974    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    -0.950 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         2.096     1.146    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_clk
+    SLICE_X108Y263       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/C
+                         clock pessimism              0.033     1.179    
+    SLICE_X108Y263       FDRE (Setup_DFF2_SLICEL_C_D)
+                                                      0.025     1.204    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]
+  -------------------------------------------------------------------
+                         data arrival                           1.165    
+                         clock arrival                          1.204    
+  -------------------------------------------------------------------
+                         relative delay                        -0.039    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock gtwiz_userclk_tx_srcclk_out[0] rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.099     0.099    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.114     0.213 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+    X3Y4 (CLOCK_ROOT)    net (fo=234, routed)         0.464     0.677    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_clk
+    SLICE_X107Y263       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X107Y263       FDRE (Prop_DFF_SLICEL_C_Q)
+                                                      0.059     0.736 r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]/Q
+                         net (fo=1, routed)           0.072     0.808    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/async_path[0]
+    SLICE_X107Y262       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.113     0.113    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.130     0.243 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.556     0.799    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -2.432    -1.633 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.245    -1.388    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028    -1.360 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         2.362     1.002    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_clk
+    SLICE_X107Y262       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]/C
+                         clock pessimism             -0.033     0.969    
+    SLICE_X107Y262       FDRE (Hold_HFF2_SLICEL_C_D)
+                                                      0.062     1.031    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]
+  -------------------------------------------------------------------
+                         data arrival                           0.808    
+                         clock arrival                          1.031    
+  -------------------------------------------------------------------
+                         relative delay                        -0.223    
+
+
+
+Id: 5
+set_bus_skew -from [get_cells [list {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[0]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]}]] -to [get_cells [list {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]}]] 13.468
+Requirement: 13.468ns
+Endpoints: 4
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_tmds_pix_unbuf    gtwiz_userclk_tx_srcclk_out[0]
+                                            u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+                                                                            u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+                                                                                                            Slow         0.159     13.309
+
+
+Slack (MET) :             13.309ns  (requirement - actual skew)
+  Endpoint Source:        u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Endpoint Destination:   u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+                            (rising edge-triggered cell FDRE clocked by gtwiz_userclk_tx_srcclk_out[0])
+  Reference Source:       u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_tmds_pix_unbuf)
+  Reference Destination:  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+                            (rising edge-triggered cell FDRE clocked by gtwiz_userclk_tx_srcclk_out[0])
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            13.468ns
+  Endpoint Relative Delay:    0.691ns
+  Reference Relative Delay:   0.486ns
+  Relative CRPR:              0.046ns
+  Actual Bus Skew:            0.159ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.113     0.113    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.130     0.243 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.556     0.799    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -2.432    -1.633 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.245    -1.388    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028    -1.360 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         2.345     0.985    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_clk
+    SLICE_X108Y263       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X108Y263       FDRE (Prop_DFF_SLICEL_C_Q)
+                                                      0.079     1.064 r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]/Q
+                         net (fo=1, routed)           0.364     1.428    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/async_path[2]
+    SLICE_X108Y263       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock gtwiz_userclk_tx_srcclk_out[0] rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.099     0.099    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.114     0.213 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+    X3Y4 (CLOCK_ROOT)    net (fo=234, routed)         0.466     0.679    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_clk
+    SLICE_X108Y263       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/C
+                         clock pessimism              0.033     0.712    
+    SLICE_X108Y263       FDRE (Setup_GFF2_SLICEL_C_D)
+                                                      0.025     0.737    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]
+  -------------------------------------------------------------------
+                         data arrival                           1.428    
+                         clock arrival                          0.737    
+  -------------------------------------------------------------------
+                         relative delay                         0.691    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_tmds_pix_unbuf rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.099     0.099    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.114     0.213 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+                         net (fo=234, routed)         0.497     0.710    u_hdmi_gth_tx/tx_usrclk2
+    MMCM_X1Y4            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                     -1.899    -1.189 r  u_hdmi_gth_tx/u_tx_mmcm/CLKOUT0
+                         net (fo=1, routed)           0.215    -0.974    u_hdmi_gth_tx/clk_tmds_pix_unbuf
+    BUFGCE_X1Y109        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    -0.950 r  u_hdmi_gth_tx/u_bufg_tx_pix/O
+    X1Y3 (CLOCK_ROOT)    net (fo=713, routed)         2.091     1.141    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_clk
+    SLICE_X108Y264       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X108Y264       FDRE (Prop_HFF2_SLICEL_C_Q)
+                                                      0.059     1.200 r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]/Q
+                         net (fo=1, routed)           0.110     1.310    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/async_path[1]
+    SLICE_X108Y264       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock gtwiz_userclk_tx_srcclk_out[0] rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X0Y16  GTHE4_CHANNEL                0.000     0.000 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=2, routed)           0.113     0.113    u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X0Y99        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.130     0.243 r  u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst/O
+    X3Y4 (CLOCK_ROOT)    net (fo=234, routed)         0.552     0.795    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_clk
+    SLICE_X108Y264       FDRE                                         r  u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]/C
+                         clock pessimism             -0.033     0.762    
+    SLICE_X108Y264       FDRE (Hold_CFF2_SLICEL_C_D)
+                                                      0.062     0.824    u_hdmi_gth_tx/u_tmds_gearbox_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]
+  -------------------------------------------------------------------
+                         data arrival                           1.310    
+                         clock arrival                          0.824    
+  -------------------------------------------------------------------
+                         relative delay                         0.486    
+
+
+

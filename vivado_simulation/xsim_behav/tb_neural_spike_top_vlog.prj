@@ -1,0 +1,23 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ipshared/ec67/hdl" --include "../../../../Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ipshared/2fcd/hdl" --include "D:/Vivado/2023.2/data/xilinx_vip/include" \
+"../../../../src/spike_sorting/bandpass_fir.v" \
+"../../../../src/display/bar_chart.v" \
+"../../../../src/display/dashboard_renderer.v" \
+"../../../../src/spike_sorting/feature_extract.v" \
+"../../../../src/hdmi/hdmi_timing_gen.v" \
+"../../../../src/spike_sorting/neo_detector.v" \
+"../../../../src/top/neural_spike_top.v" \
+"../../../../src/spike_sorting/online_cluster.v" \
+"../../../../src/display/scatter_plot.v" \
+"../../../../src/spike_sorting/spike_gen.v" \
+"../../../../src/spike_sorting/spike_sort_pipeline.v" \
+"../../../../src/display/strip_chart.v" \
+"../../../../src/display/telemetry_hud.v" \
+"../../../../src/spike_sorting/waveform_buffer.v" \
+"../../../../sim/tb_neural_spike_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

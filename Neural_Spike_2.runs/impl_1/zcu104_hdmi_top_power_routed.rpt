@@ -1,0 +1,214 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date             : Mon Nov 16 13:07:28 2026
+| Host             : DESKTOP-1F5G67C running 64-bit major release  (build 9200)
+| Command          : report_power -file zcu104_hdmi_top_power_routed.rpt -pb zcu104_hdmi_top_power_summary_routed.pb -rpx zcu104_hdmi_top_power_routed.rpx
+| Design           : zcu104_hdmi_top
+| Device           : xczu7ev-ffvc1156-2-e
+| Design State     : routed
+| Grade            : extended
+| Process          : typical
+| Characterization : Production
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+--------------+
+| Total On-Chip Power (W)  | 3.968        |
+| Design Power Budget (W)  | Unspecified* |
+| Power Budget Margin (W)  | NA           |
+| Dynamic (W)              | 3.212        |
+| Device Static (W)        | 0.756        |
+| Effective TJA (C/W)      | 1.0          |
+| Max Ambient (C)          | 96.1         |
+| Junction Temperature (C) | 28.9         |
+| Confidence Level         | Low          |
+| Setting File             | ---          |
+| Simulation Activity File | ---          |
+| Design Nets Matched      | NA           |
++--------------------------+--------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
++--------------------------+-----------+----------+-----------+-----------------+
+| Clocks                   |     0.098 |       15 |       --- |             --- |
+| CLB Logic                |     0.034 |    63670 |       --- |             --- |
+|   LUT as Logic           |     0.032 |    20997 |    230400 |            9.11 |
+|   CARRY8                 |     0.001 |      768 |     28800 |            2.67 |
+|   Register               |    <0.001 |    31576 |    460800 |            6.85 |
+|   LUT as Shift Register  |    <0.001 |       92 |    101760 |            0.09 |
+|   LUT as Distributed RAM |    <0.001 |       36 |    101760 |            0.04 |
+|   BUFG                   |    <0.001 |        1 |        64 |            1.56 |
+|   Others                 |     0.000 |      264 |       --- |             --- |
+|   F7/F8 Muxes            |     0.000 |     4564 |    230400 |            1.98 |
+| Signals                  |     0.062 |    47321 |       --- |             --- |
+| Block RAM                |     0.014 |       18 |       312 |            5.77 |
+| MMCM                     |     0.082 |        0 |       --- |             --- |
+| DSPs                     |     0.006 |       11 |      1728 |            0.64 |
+| I/O                      |     0.029 |       26 |       360 |            7.22 |
+| GTH                      |     0.247 |        3 |        20 |           15.00 |
+| PS8                      |     2.639 |        1 |       --- |             --- |
+| Static Power             |     0.756 |          |           |                 |
+|   PS Static              |     0.099 |          |           |                 |
+|   PL Static              |     0.657 |          |           |                 |
+| Total                    |     3.968 |          |           |                 |
++--------------------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Source          | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Vccint          |       0.850 |     0.423 |       0.269 |      0.154 |       NA    | Unspecified | NA         |
+| Vccint_io       |       0.850 |     0.072 |       0.001 |      0.071 |       NA    | Unspecified | NA         |
+| Vccbram         |       0.850 |     0.003 |       0.001 |      0.002 |       NA    | Unspecified | NA         |
+| Vccaux          |       1.800 |     0.193 |       0.046 |      0.147 |       NA    | Unspecified | NA         |
+| Vccaux_io       |       1.800 |     0.059 |       0.004 |      0.055 |       NA    | Unspecified | NA         |
+| Vcco33          |       3.300 |     0.010 |       0.003 |      0.007 |       NA    | Unspecified | NA         |
+| Vcco25          |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18          |       1.800 |     0.006 |       0.006 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco15          |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco135         |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco12          |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco10          |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccadc          |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
+| VCC_PSINTFP     |       0.850 |     1.048 |       1.013 |      0.035 |       NA    | Unspecified | NA         |
+| VCC_PSINTLP     |       0.850 |     0.251 |       0.244 |      0.007 |       NA    | Unspecified | NA         |
+| VPS_MGTRAVCC    |       0.850 |     0.139 |       0.138 |      0.001 |       NA    | Unspecified | NA         |
+| VCC_PSINTFP_DDR |       0.850 |     0.719 |       0.714 |      0.004 |       NA    | Unspecified | NA         |
+| VCC_PSPLL       |       1.200 |     0.071 |       0.069 |      0.002 |       NA    | Unspecified | NA         |
+| VPS_MGTRAVTT    |       1.800 |     0.034 |       0.033 |      0.001 |       NA    | Unspecified | NA         |
+| VCCO_PSDDR_504  |       1.200 |     0.620 |       0.586 |      0.034 |       NA    | Unspecified | NA         |
+| VCC_PSAUX       |       1.800 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
+| VCC_PSBATT      |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| VCC_PSDDR_PLL   |       1.800 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
+| VCCO_PSIO0_500  |       1.800 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
+| VCCO_PSIO1_501  |       1.800 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
+| VCCO_PSIO2_502  |       1.800 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
+| VCCO_PSIO3_503  |       3.300 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
+| VCC_PSADC       |       1.800 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
+| VCCINT_VCU      |       0.900 |     0.027 |       0.000 |      0.027 |       NA    | Unspecified | NA         |
+| MGTAVcc         |       0.900 |     0.046 |       0.035 |      0.011 |       NA    | Unspecified | NA         |
+| MGTAVtt         |       1.200 |     0.173 |       0.150 |      0.023 |       NA    | Unspecified | NA         |
+| MGTVccaux       |       1.800 |     0.012 |       0.012 |      0.000 |       NA    | Unspecified | NA         |
++-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                                | Action                                                                                                     |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                       |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks                 |                                                                                                            |
+| I/O nodes activity          | Low        | More than 75% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view   |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes         | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                           |                                                                                                            |
+|                             |            |                                                        |                                                                                                            |
+| Overall confidence level    | Low        |                                                        |                                                                                                            |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 1.0                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 1.5                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++--------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+| Clock                          | Domain                                                                                                                                                                                                                       | Constraint (ns) |
++--------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+| GTHE4_CHANNEL_RXOUTCLKPCS[0]   | u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/GTHE4_CHANNEL_RXOUTCLKPCS[0]   |            26.9 |
+| GTHE4_CHANNEL_RXOUTCLKPCS[1]   | u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/GTHE4_CHANNEL_RXOUTCLKPCS[1]   |            26.9 |
+| GTHE4_CHANNEL_RXOUTCLKPCS[2]   | u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/GTHE4_CHANNEL_RXOUTCLKPCS[2]   |            26.9 |
+| clk_fb                         | u_neural_spike_top/clk_fb                                                                                                                                                                                                    |            50.0 |
+| clk_pl_0                       | u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[0]                                                                                                                                                           |            10.0 |
+| clk_pl_1                       | u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0/inst/pl_clk_unbuffered[1]                                                                                                                                                           |            40.0 |
+| clk_proc_unbuf                 | u_neural_spike_top/clk_proc_unbuf                                                                                                                                                                                            |             6.7 |
+| clk_tmds_pix_unbuf             | u_hdmi_gth_tx/clk_tmds_pix_unbuf                                                                                                                                                                                             |            13.5 |
+| gtwiz_userclk_tx_srcclk_out[0] | u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[4].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gtwiz_userclk_tx_srcclk_out[0] |            26.9 |
+| mmcm_fb                        | u_hdmi_gth_tx/mmcm_fb                                                                                                                                                                                                        |            26.9 |
+| qpll0outclk_out[0]             | u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_common.gen_common_container[4].gen_enabled_common.gthe4_common_wrapper_inst/common_inst/qpll0outclk_out[0]      |             0.2 |
+| qpll0outrefclk_out[0]          | u_hdmi_gth_tx/u_gt_hdmi_tx/inst/gen_gtwizard_gthe4_top.gt_hdmi_tx_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_common.gen_common_container[4].gen_enabled_common.gthe4_common_wrapper_inst/common_inst/qpll0outrefclk_out[0]   |             6.7 |
+| tx_refclk_148m5                | TX_REFCLK_P_IN                                                                                                                                                                                                               |             6.7 |
++--------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++--------------------------------------------+-----------+
+| Name                                       | Power (W) |
++--------------------------------------------+-----------+
+| zcu104_hdmi_top                            |     3.212 |
+|   u_bd                                     |     2.651 |
+|     neural_spike_bd_i                      |     2.650 |
+|       axi_periph                           |     0.007 |
+|       fmch_axi_iic                         |     0.002 |
+|       zynq_ultra_ps_e_0                    |     2.640 |
+|   u_dataset_ctrl                           |     0.019 |
+|   u_fb_overlay                             |     0.006 |
+|     u_fb_fifo                              |     0.004 |
+|       gnuram_async_fifo.xpm_fifo_base_inst |     0.004 |
+|   u_hdmi_gth_tx                            |     0.350 |
+|     u_gt_hdmi_tx                           |     0.248 |
+|       inst                                 |     0.248 |
+|     u_tmds_gearbox_fifo                    |     0.001 |
+|       gnuram_async_fifo.xpm_fifo_base_inst |     0.001 |
+|   u_neural_spike_top                       |     0.174 |
+|     u_pipeline                             |     0.103 |
+|       u_bandpass_fir                       |     0.041 |
+|       u_feature_extract                    |     0.017 |
+|       u_neo_detector                       |     0.007 |
+|       u_online_cluster                     |     0.010 |
+|       u_spike_gen                          |     0.002 |
+|       u_waveform_buffer                    |     0.024 |
+|     u_renderer                             |     0.066 |
+|       u_scatter_plot                       |     0.010 |
+|       u_strip_chart                        |     0.055 |
+|     u_timing_gen                           |     0.003 |
++--------------------------------------------+-----------+
+
+

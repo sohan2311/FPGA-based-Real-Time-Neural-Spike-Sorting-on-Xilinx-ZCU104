@@ -1,0 +1,1330 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Mon Nov 16 12:52:23 2026
+# Process ID: 7008
+# Current directory: D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1
+# Command line: vivado.exe -log zcu104_hdmi_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source zcu104_hdmi_top.tcl
+# Log file: D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/zcu104_hdmi_top.vds
+# Journal file: D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1\vivado.jou
+# Running On: DESKTOP-1F5G67C, OS: Windows, CPU Frequency: 2112 MHz, CPU Physical cores: 20, Host memory: 16862 MB
+#-----------------------------------------------------------
+source zcu104_hdmi_top.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Vivado/2023.2/data/ip'.
+Command: synth_design -top zcu104_hdmi_top -part xczu7ev-ffvc1156-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 10724
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2134.180 ; gain = 385.941
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'zcu104_hdmi_top' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/top/zcu104_hdmi_top.v:10]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd_wrapper' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/hdl/neural_spike_bd_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'IOBUF' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:78197]
+INFO: [Synth 8-6155] done synthesizing module 'IOBUF' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:78197]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:423]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd_axi_periph_0' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:1019]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_SXI9K0' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_SXI9K0' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:13]
+INFO: [Synth 8-6157] synthesizing module 'm01_couplers_imp_1L3RPPQ' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:145]
+INFO: [Synth 8-6155] done synthesizing module 'm01_couplers_imp_1L3RPPQ' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:145]
+INFO: [Synth 8-6157] synthesizing module 'm02_couplers_imp_1WUJW71' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:277]
+INFO: [Synth 8-6155] done synthesizing module 'm02_couplers_imp_1WUJW71' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:277]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_K8DNUG' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:1705]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd_auto_pc_0' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd_auto_pc_0' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_K8DNUG' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:1705]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd_xbar_0' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_xbar_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd_xbar_0' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_xbar_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd_axi_periph_0' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:1019]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd_fmch_axi_iic_0' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_fmch_axi_iic_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd_fmch_axi_iic_0' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_fmch_axi_iic_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'iic2intc_irpt' of module 'neural_spike_bd_fmch_axi_iic_0' is unconnected for instance 'fmch_axi_iic' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:879]
+WARNING: [Synth 8-7071] port 'gpo' of module 'neural_spike_bd_fmch_axi_iic_0' is unconnected for instance 'fmch_axi_iic' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:879]
+WARNING: [Synth 8-7023] instance 'fmch_axi_iic' of module 'neural_spike_bd_fmch_axi_iic_0' has 27 connections declared, but only 25 given [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:879]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd_hdmi_ctrl_gpio_0' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_hdmi_ctrl_gpio_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd_hdmi_ctrl_gpio_0' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_hdmi_ctrl_gpio_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd_rst_ps8_0_100M_0' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_rst_ps8_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd_rst_ps8_0_100M_0' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_rst_ps8_0_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'neural_spike_bd_rst_ps8_0_100M_0' is unconnected for instance 'rst_ps8_0_100M' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:927]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'neural_spike_bd_rst_ps8_0_100M_0' is unconnected for instance 'rst_ps8_0_100M' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:927]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'neural_spike_bd_rst_ps8_0_100M_0' is unconnected for instance 'rst_ps8_0_100M' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:927]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'neural_spike_bd_rst_ps8_0_100M_0' is unconnected for instance 'rst_ps8_0_100M' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:927]
+WARNING: [Synth 8-7023] instance 'rst_ps8_0_100M' of module 'neural_spike_bd_rst_ps8_0_100M_0' has 10 connections declared, but only 6 given [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:927]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_bd_zynq_ultra_ps_e_0_0' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_zynq_ultra_ps_e_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd_zynq_ultra_ps_e_0_0' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/neural_spike_bd_zynq_ultra_ps_e_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'maxigp2_awuser' of module 'neural_spike_bd_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:934]
+WARNING: [Synth 8-7071] port 'maxigp2_aruser' of module 'neural_spike_bd_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:934]
+WARNING: [Synth 8-7023] instance 'zynq_ultra_ps_e_0' of module 'neural_spike_bd_zynq_ultra_ps_e_0_0' has 84 connections declared, but only 82 given [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:934]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd' (0#1) [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/synth/neural_spike_bd.v:423]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_bd_wrapper' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/hdl/neural_spike_bd_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'axi_dataset_ctrl' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_dataset_ctrl.v:33]
+	Parameter DEPTH bound to: 4096 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'axi_dataset_ctrl' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_dataset_ctrl.v:33]
+INFO: [Synth 8-6157] synthesizing module 'neural_spike_top' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/top/neural_spike_top.v:19]
+	Parameter DP_PIXEL_ORDER bound to: 0 - type: integer 
+	Parameter USE_EXT_PIXEL_CLK bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'MMCME4_BASE' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:82694]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 74.250000 - type: double 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT0_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT1_DIVIDE bound to: 20 - type: integer 
+	Parameter CLKOUT1_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT1_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT2_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT3_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT4_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT5_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT6_DIVIDE bound to: 1 - type: integer 
+	Parameter DIVCLK_DIVIDE bound to: 5 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME4_BASE' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:82694]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:1951]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:1951]
+INFO: [Synth 8-6157] synthesizing module 'spike_sort_pipeline' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/spike_sort_pipeline.v:14]
+	Parameter CLK_FREQ bound to: 148500000 - type: integer 
+	Parameter SAMPLE_RATE bound to: 30000 - type: integer 
+	Parameter NUM_CHANNELS bound to: 4 - type: integer 
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+	Parameter FEATURE_WIDTH bound to: 16 - type: integer 
+	Parameter NUM_CLUSTERS bound to: 3 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'spike_gen' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/spike_gen.v:10]
+	Parameter CLK_FREQ bound to: 148500000 - type: integer 
+	Parameter SAMPLE_RATE bound to: 30000 - type: integer 
+	Parameter NUM_CHANNELS bound to: 4 - type: integer 
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'spike_gen' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/spike_gen.v:10]
+INFO: [Synth 8-6157] synthesizing module 'bandpass_fir' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/bandpass_fir.v:9]
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+	Parameter NUM_CHANNELS bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'bandpass_fir' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/bandpass_fir.v:9]
+INFO: [Synth 8-6157] synthesizing module 'neo_detector' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:9]
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+	Parameter NUM_CHANNELS bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'neo_detector' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:9]
+INFO: [Synth 8-6157] synthesizing module 'waveform_buffer' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/waveform_buffer.v:9]
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+	Parameter NUM_CHANNELS bound to: 4 - type: integer 
+	Parameter SPIKE_LEN bound to: 32 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/waveform_buffer.v:109]
+INFO: [Synth 8-6155] done synthesizing module 'waveform_buffer' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/waveform_buffer.v:9]
+INFO: [Synth 8-6157] synthesizing module 'feature_extract' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:9]
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+	Parameter FEAT_WIDTH bound to: 16 - type: integer 
+	Parameter SPIKE_LEN bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'feature_extract' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:9]
+INFO: [Synth 8-6157] synthesizing module 'online_cluster' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/online_cluster.v:9]
+	Parameter FEAT_WIDTH bound to: 16 - type: integer 
+	Parameter NUM_CLUSTERS bound to: 3 - type: integer 
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/online_cluster.v:129]
+INFO: [Synth 8-6155] done synthesizing module 'online_cluster' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/online_cluster.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'spike_sort_pipeline' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/spike_sort_pipeline.v:14]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_timing_gen' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/hdmi/hdmi_timing_gen.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_timing_gen' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/hdmi/hdmi_timing_gen.v:10]
+INFO: [Synth 8-6157] synthesizing module 'dashboard_renderer' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/dashboard_renderer.v:13]
+INFO: [Synth 8-6157] synthesizing module 'strip_chart' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/strip_chart.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'strip_chart' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/strip_chart.v:10]
+INFO: [Synth 8-6157] synthesizing module 'scatter_plot' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'scatter_plot' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:11]
+INFO: [Synth 8-6157] synthesizing module 'bar_chart' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/bar_chart.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'bar_chart' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/bar_chart.v:9]
+INFO: [Synth 8-6157] synthesizing module 'telemetry_hud' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/telemetry_hud.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'telemetry_hud' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/telemetry_hud.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'dashboard_renderer' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/dashboard_renderer.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'neural_spike_top' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/top/neural_spike_top.v:19]
+INFO: [Synth 8-6157] synthesizing module 'axi_fb_overlay' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:15]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_async' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2158]
+	Parameter FIFO_MEMORY_TYPE bound to: block - type: string 
+	Parameter ECC_MODE bound to: no_ecc - type: string 
+	Parameter RELATED_CLOCKS bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter FIFO_WRITE_DEPTH bound to: 1024 - type: integer 
+	Parameter WRITE_DATA_WIDTH bound to: 64 - type: integer 
+	Parameter WR_DATA_COUNT_WIDTH bound to: 11 - type: integer 
+	Parameter PROG_FULL_THRESH bound to: 960 - type: integer 
+	Parameter FULL_RESET_VALUE bound to: 0 - type: integer 
+	Parameter USE_ADV_FEATURES bound to: 0004 - type: string 
+	Parameter READ_MODE bound to: fwft - type: string 
+	Parameter FIFO_READ_LATENCY bound to: 0 - type: integer 
+	Parameter READ_DATA_WIDTH bound to: 64 - type: integer 
+	Parameter RD_DATA_COUNT_WIDTH bound to: 11 - type: integer 
+	Parameter PROG_EMPTY_THRESH bound to: 16 - type: integer 
+	Parameter DOUT_RESET_VALUE bound to: 0 - type: string 
+	Parameter CDC_SYNC_STAGES bound to: 2 - type: integer 
+	Parameter WAKEUP_TIME bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_base' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base' [D:/Vivado/2023.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray' [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_vec' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1892]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_vec' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1892]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray__parameterized0' [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray__parameterized0' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_vec__parameterized0' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1892]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_vec__parameterized0' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1892]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray__parameterized1' [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray__parameterized1' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-226] default block is never used [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1214]
+INFO: [Synth 8-226] default block is never used [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1281]
+INFO: [Synth 8-226] default block is never used [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1303]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_bit' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1914]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_bit' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1914]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_rst' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1626]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_sync_rst' [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_sync_rst' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_rst' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1626]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized0' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized0' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized1' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized1' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized2' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized2' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_base' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_async' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2158]
+WARNING: [Synth 8-7071] port 'prog_full' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'overflow' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'almost_full' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'wr_ack' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'prog_empty' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'rd_data_count' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'underflow' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'almost_empty' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'data_valid' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'sbiterr' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7071] port 'dbiterr' of module 'xpm_fifo_async' is unconnected for instance 'u_fb_fifo' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+WARNING: [Synth 8-7023] instance 'u_fb_fifo' of module 'xpm_fifo_async' has 26 connections declared, but only 15 given [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:231]
+INFO: [Synth 8-6155] done synthesizing module 'axi_fb_overlay' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/axi/axi_fb_overlay.v:15]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_gth_tx' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/hdmi/hdmi_gth_tx.v:17]
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS_GTE4' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:73823]
+	Parameter REFCLK_EN_TX_PATH bound to: 1'b0 
+	Parameter REFCLK_HROW_CK_SEL bound to: 2'b00 
+	Parameter REFCLK_ICNTL_RX bound to: 2'b00 
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS_GTE4' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:73823]
+INFO: [Synth 8-6157] synthesizing module 'gt_hdmi_tx' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/gt_hdmi_tx_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'gt_hdmi_tx' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/.Xil/Vivado-7008-DESKTOP-1F5G67C/realtime/gt_hdmi_tx_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'MMCME4_BASE__parameterized0' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:82694]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 24.000000 - type: double 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 26.936000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 12.000000 - type: double 
+	Parameter CLKOUT1_DIVIDE bound to: 24 - type: integer 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter REF_JITTER1 bound to: 0.010000 - type: double 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME4_BASE__parameterized0' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:82694]
+INFO: [Synth 8-6157] synthesizing module 'ODDRE1' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:96754]
+	Parameter IS_C_INVERTED bound to: 1'b0 
+	Parameter IS_D1_INVERTED bound to: 1'b0 
+	Parameter IS_D2_INVERTED bound to: 1'b0 
+	Parameter SIM_DEVICE bound to: ULTRASCALE_PLUS - type: string 
+	Parameter SRVAL bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'ODDRE1' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:96754]
+INFO: [Synth 8-6157] synthesizing module 'OBUFDS' [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:93073]
+INFO: [Synth 8-6155] done synthesizing module 'OBUFDS' (0#1) [D:/Vivado/2023.2/scripts/rt/data/unisim_comp.v:93073]
+INFO: [Synth 8-6157] synthesizing module 'tmds_encoder' [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/hdmi/tmds_encoder.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'tmds_encoder' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/hdmi/tmds_encoder.v:8]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_async__parameterized0' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2158]
+	Parameter FIFO_MEMORY_TYPE bound to: distributed - type: string 
+	Parameter ECC_MODE bound to: no_ecc - type: string 
+	Parameter RELATED_CLOCKS bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter FIFO_WRITE_DEPTH bound to: 16 - type: integer 
+	Parameter WRITE_DATA_WIDTH bound to: 60 - type: integer 
+	Parameter WR_DATA_COUNT_WIDTH bound to: 5 - type: integer 
+	Parameter PROG_FULL_THRESH bound to: 13 - type: integer 
+	Parameter FULL_RESET_VALUE bound to: 0 - type: integer 
+	Parameter USE_ADV_FEATURES bound to: 0000 - type: string 
+	Parameter READ_MODE bound to: fwft - type: string 
+	Parameter FIFO_READ_LATENCY bound to: 0 - type: integer 
+	Parameter READ_DATA_WIDTH bound to: 60 - type: integer 
+	Parameter RD_DATA_COUNT_WIDTH bound to: 5 - type: integer 
+	Parameter PROG_EMPTY_THRESH bound to: 3 - type: integer 
+	Parameter DOUT_RESET_VALUE bound to: 0 - type: string 
+	Parameter CDC_SYNC_STAGES bound to: 2 - type: integer 
+	Parameter WAKEUP_TIME bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_base__parameterized0' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized0' [D:/Vivado/2023.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized0' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray__parameterized2' [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray__parameterized2' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_vec__parameterized1' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1892]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_vec__parameterized1' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1892]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray__parameterized3' [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray__parameterized3' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_vec__parameterized2' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1892]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_vec__parameterized2' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1892]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray__parameterized4' [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray__parameterized4' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-226] default block is never used [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1214]
+INFO: [Synth 8-226] default block is never used [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1281]
+INFO: [Synth 8-226] default block is never used [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1303]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized3' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized3' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized4' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized4' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized5' [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized5' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1866]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_base__parameterized0' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_async__parameterized0' (0#1) [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2158]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_gth_tx' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/hdmi/hdmi_gth_tx.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'zcu104_hdmi_top' (0#1) [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/top/zcu104_hdmi_top.v:10]
+WARNING: [Synth 8-6014] Unused sequential element combined_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/spike_gen.v:356]
+WARNING: [Synth 8-6014] Unused sequential element sample_lo_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/bandpass_fir.v:158]
+WARNING: [Synth 8-6014] Unused sequential element sample_hi_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/bandpass_fir.v:159]
+WARNING: [Synth 8-6014] Unused sequential element sym_sum_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/bandpass_fir.v:163]
+WARNING: [Synth 8-6014] Unused sequential element coeff_val_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/bandpass_fir.v:170]
+WARNING: [Synth 8-6014] Unused sequential element mult_result_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/bandpass_fir.v:173]
+WARNING: [Synth 8-7137] Register delay_mem_reg in module bandpass_fir has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-4767] Trying to implement RAM 'delay_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "delay_mem_reg" dissolved into registers
+WARNING: [Synth 8-6014] Unused sequential element p1_xn2_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:88]
+WARNING: [Synth 8-6014] Unused sequential element x_n2_reg[0] was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:92]
+WARNING: [Synth 8-6014] Unused sequential element x_n2_reg[1] was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:92]
+WARNING: [Synth 8-6014] Unused sequential element x_n2_reg[2] was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:92]
+WARNING: [Synth 8-6014] Unused sequential element x_n2_reg[3] was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:92]
+WARNING: [Synth 8-6014] Unused sequential element sq_center_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:132]
+WARNING: [Synth 8-6014] Unused sequential element cross_prod_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:133]
+WARNING: [Synth 8-6014] Unused sequential element psi_val_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:134]
+WARNING: [Synth 8-7137] Register circ_buf_reg in module waveform_buffer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-4767] Trying to implement RAM 'circ_buf_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "circ_buf_reg" dissolved into registers
+WARNING: [Synth 8-6014] Unused sequential element accumulating_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:130]
+WARNING: [Synth 8-6014] Unused sequential element centered_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:142]
+WARNING: [Synth 8-6014] Unused sequential element prod0_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:145]
+WARNING: [Synth 8-6014] Unused sequential element prod1_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:146]
+WARNING: [Synth 8-6014] Unused sequential element prod2_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:147]
+WARNING: [Synth 8-6014] Unused sequential element total0_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:150]
+WARNING: [Synth 8-6014] Unused sequential element total1_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:151]
+WARNING: [Synth 8-6014] Unused sequential element total2_reg was removed.  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:152]
+WARNING: [Synth 8-7137] Register wave_mem_ch0_reg in module strip_chart has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register wave_mem_ch1_reg in module strip_chart has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register wave_mem_ch2_reg in module strip_chart has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register wave_mem_ch3_reg in module strip_chart has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-4767] Trying to implement RAM 'wave_mem_ch0_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "wave_mem_ch0_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'wave_mem_ch1_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "wave_mem_ch1_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'wave_mem_ch2_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "wave_mem_ch2_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'wave_mem_ch3_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "wave_mem_ch3_reg" dissolved into registers
+WARNING: [Synth 8-7137] Register pt_x_reg[0] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[1] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[2] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[3] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[4] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[5] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[6] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[7] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[8] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[9] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[10] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[11] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[12] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[13] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[14] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[15] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[16] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[17] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[18] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[19] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[20] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[21] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[22] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[23] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[24] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[25] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[26] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[27] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[28] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[29] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[30] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[31] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[32] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[33] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[34] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[35] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[36] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[37] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[38] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[39] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[40] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[41] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[42] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[43] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[44] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[45] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[46] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[47] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[48] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[49] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[50] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[51] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[52] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[53] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[54] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[55] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[56] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[57] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[58] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[59] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[60] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[61] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[62] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[63] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[64] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[65] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[66] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[67] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[68] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[69] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[70] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[71] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[72] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[73] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[74] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[75] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[76] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[77] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[78] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[79] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[80] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[81] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[82] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[83] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[84] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[85] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[86] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[87] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[88] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[89] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[90] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[91] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[92] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+WARNING: [Synth 8-7137] Register pt_x_reg[93] in module scatter_plot has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/display/scatter_plot.v:73]
+INFO: [Common 17-14] Message 'Synth 8-7137' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-6014] Unused sequential element gen_rd_b.gen_doutb_pipe.enb_pipe_reg[0] was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:3069]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element gen_fwft.empty_fwft_fb_reg was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1398]
+WARNING: [Synth 8-6014] Unused sequential element gen_rd_b.gen_doutb_pipe.enb_pipe_reg[0] was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:3069]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element gen_fwft.empty_fwft_fb_reg was removed.  [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1398]
+WARNING: [Synth 8-3917] design zcu104_hdmi_top has port TX_EN_OUT driven by constant 1
+WARNING: [Synth 8-7129] Port sleep in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsta in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port regcea in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port injectsbiterra in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port injectdbiterra in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port web[0] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[59] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[58] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[57] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[56] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[55] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[54] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[53] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[52] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[51] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[50] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[49] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[48] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[47] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[46] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[45] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[44] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[43] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[42] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[41] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[40] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[39] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[38] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[37] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[36] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[35] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[34] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[33] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[32] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[31] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[30] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[29] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[28] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[27] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[26] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[25] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[24] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[23] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[22] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[21] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[20] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[19] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[18] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[17] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[16] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[15] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[14] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[13] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[12] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[11] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[10] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[9] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[8] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[7] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[6] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[5] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[4] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[3] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[2] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[1] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[0] in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port injectsbiterrb in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port injectdbiterrb in module xpm_memory_base__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sleep in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rsta in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port regcea in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port injectsbiterra in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port injectdbiterra in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[63] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[62] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[61] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[60] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[59] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[58] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[57] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[56] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[55] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[54] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[53] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[52] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[51] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[50] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[49] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[48] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[47] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[46] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[45] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[44] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[43] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[42] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[41] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[40] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[39] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[38] in module xpm_memory_base is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dinb[37] in module xpm_memory_base is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 2578.621 ; gain = 830.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 2594.977 ; gain = 846.738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 2594.977 ; gain = 846.738
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.276 . Memory (MB): peak = 2608.582 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 10 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_zynq_ultra_ps_e_0_0/neural_spike_bd_zynq_ultra_ps_e_0_0/neural_spike_bd_zynq_ultra_ps_e_0_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_zynq_ultra_ps_e_0_0/neural_spike_bd_zynq_ultra_ps_e_0_0/neural_spike_bd_zynq_ultra_ps_e_0_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0'
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_rst_ps8_0_100M_0/neural_spike_bd_rst_ps8_0_100M_0/neural_spike_bd_rst_ps8_0_100M_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/rst_ps8_0_100M'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_rst_ps8_0_100M_0/neural_spike_bd_rst_ps8_0_100M_0/neural_spike_bd_rst_ps8_0_100M_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/rst_ps8_0_100M'
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_xbar_0/neural_spike_bd_xbar_0/neural_spike_bd_xbar_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/axi_periph/xbar'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_xbar_0/neural_spike_bd_xbar_0/neural_spike_bd_xbar_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/axi_periph/xbar'
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_auto_pc_0/neural_spike_bd_auto_pc_0/neural_spike_bd_auto_pc_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/axi_periph/s00_couplers/auto_pc'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_auto_pc_0/neural_spike_bd_auto_pc_0/neural_spike_bd_auto_pc_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/axi_periph/s00_couplers/auto_pc'
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_fmch_axi_iic_0/neural_spike_bd_fmch_axi_iic_0/neural_spike_bd_fmch_axi_iic_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/fmch_axi_iic'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_fmch_axi_iic_0/neural_spike_bd_fmch_axi_iic_0/neural_spike_bd_fmch_axi_iic_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/fmch_axi_iic'
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_hdmi_ctrl_gpio_0/neural_spike_bd_hdmi_ctrl_gpio_0/neural_spike_bd_hdmi_ctrl_gpio_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/hdmi_ctrl_gpio'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/bd/neural_spike_bd/ip/neural_spike_bd_hdmi_ctrl_gpio_0/neural_spike_bd_hdmi_ctrl_gpio_0/neural_spike_bd_hdmi_ctrl_gpio_0_in_context.xdc] for cell 'u_bd/neural_spike_bd_i/hdmi_ctrl_gpio'
+Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc] for cell 'u_hdmi_gth_tx/u_gt_hdmi_tx'
+Finished Parsing XDC File [d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc] for cell 'u_hdmi_gth_tx/u_gt_hdmi_tx'
+Parsing XDC File [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/constrs/zcu104_neural_spike.xdc]
+INFO: [Timing 38-2] Deriving generated clocks [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/constrs/zcu104_neural_spike.xdc:79]
+Finished Parsing XDC File [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/constrs/zcu104_neural_spike.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/constrs/zcu104_neural_spike.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/zcu104_hdmi_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/zcu104_hdmi_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Vivado/2023.2/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/zcu104_hdmi_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/zcu104_hdmi_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Vivado/2023.2/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/zcu104_hdmi_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/zcu104_hdmi_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-1714] 14 XPM XDC files have been applied to the design.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 3112.965 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 10 instances were transformed.
+  BUFG => BUFGCE: 4 instances
+  IOBUF => IOBUF (IBUFCTRL, INBUF, OBUFT): 2 instances
+  MMCME4_BASE => MMCME4_ADV: 2 instances
+  OBUFDS => OBUFDS: 1 instance 
+  ODDRE1 => OSERDESE3: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.177 . Memory (MB): peak = 3112.965 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:31 . Memory (MB): peak = 3112.965 ; gain = 1364.727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:31 . Memory (MB): peak = 3112.965 ; gain = 1364.727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_RX_DAT_N_IN[0]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 5).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_RX_DAT_N_IN[0]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 6).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_RX_DAT_N_IN[1]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 7).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_RX_DAT_N_IN[1]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 8).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_RX_DAT_N_IN[2]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 9).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_RX_DAT_N_IN[2]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 10).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_RX_DAT_P_IN[0]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 11).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_RX_DAT_P_IN[0]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 12).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_RX_DAT_P_IN[1]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 13).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_RX_DAT_P_IN[1]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 14).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_RX_DAT_P_IN[2]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 15).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_RX_DAT_P_IN[2]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 16).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_DAT_N_OUT[0]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 17).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_DAT_N_OUT[0]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 18).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_DAT_N_OUT[1]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 19).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_DAT_N_OUT[1]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 20).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_DAT_N_OUT[2]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 21).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_DAT_N_OUT[2]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 22).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_DAT_P_OUT[0]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 23).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_DAT_P_OUT[0]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 24).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_DAT_P_OUT[1]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 25).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_DAT_P_OUT[1]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 26).
+Applied set_property IO_BUFFER_TYPE = NONE for HDMI_TX_DAT_P_OUT[2]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 27).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for HDMI_TX_DAT_P_OUT[2]. (constraint file  d:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.gen/sources_1/ip/gt_hdmi_tx/gt_hdmi_tx/gt_hdmi_tx_in_context.xdc, line 28).
+Applied set_property KEEP_HIERARCHY = SOFT for u_bd/neural_spike_bd_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_bd/neural_spike_bd_i/zynq_ultra_ps_e_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_bd/neural_spike_bd_i/rst_ps8_0_100M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_bd/neural_spike_bd_i/axi_periph/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_bd/neural_spike_bd_i/axi_periph/s00_couplers/auto_pc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_bd/neural_spike_bd_i/axi_periph. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_bd/neural_spike_bd_i/fmch_axi_iic. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_bd/neural_spike_bd_i/hdmi_ctrl_gpio. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_hdmi_gth_tx/u_gt_hdmi_tx. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_fb_overlay/u_fb_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_cdc_pntr.rd_pntr_cdc_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_fb_overlay/u_fb_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_cdc_pntr.wr_pntr_cdc_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_fb_overlay/u_fb_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_cdc_pntr.rd_pntr_cdc_dc_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_fb_overlay/u_fb_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_cdc_pntr.wr_pntr_cdc_dc_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_hdmi_gth_tx/u_tmds_gearbox_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_cdc_pntr.rd_pntr_cdc_dc_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_hdmi_gth_tx/u_tmds_gearbox_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_cdc_pntr.wr_pntr_cdc_dc_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_hdmi_gth_tx/u_tmds_gearbox_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_cdc_pntr.rd_pntr_cdc_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_hdmi_gth_tx/u_tmds_gearbox_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_cdc_pntr.wr_pntr_cdc_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_fb_overlay/u_fb_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /xpm_fifo_rst_inst/\gen_rst_ic.rrst_wr_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_hdmi_gth_tx/u_tmds_gearbox_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /xpm_fifo_rst_inst/\gen_rst_ic.rrst_wr_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_fb_overlay/u_fb_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /xpm_fifo_rst_inst/\gen_rst_ic.wrst_rd_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_hdmi_gth_tx/u_tmds_gearbox_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /xpm_fifo_rst_inst/\gen_rst_ic.wrst_rd_inst . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_fb_overlay/u_fb_fifo. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for u_hdmi_gth_tx/u_tmds_gearbox_fifo. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:31 . Memory (MB): peak = 3112.965 ; gain = 1364.727
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'readout_state_reg' in module 'waveform_buffer'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_rst_ic.curr_wrst_state_reg' in module 'xpm_fifo_rst__xdcDup__1'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_rst_ic.curr_rrst_state_reg' in module 'xpm_fifo_rst__xdcDup__1'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_fwft.curr_fwft_state_reg' in module 'xpm_fifo_base'
+INFO: [Synth 8-802] inferred FSM for state register 'axi_state_reg' in module 'axi_fb_overlay'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_rst_ic.curr_wrst_state_reg' in module 'xpm_fifo_rst'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_rst_ic.curr_rrst_state_reg' in module 'xpm_fifo_rst'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_fwft.curr_fwft_state_reg' in module 'xpm_fifo_base__parameterized0'
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "axi_dataset_ctrl:/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "axi_dataset_ctrl:/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "axi_dataset_ctrl:/bank_b_mem_reg"
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "axi_dataset_ctrl:/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "axi_dataset_ctrl:/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "axi_dataset_ctrl:/bank_b_mem_reg"
+INFO: [Synth 8-3971] The signal "axi_dataset_ctrl:/bank_b_mem_reg" was recognized as a true dual port RAM template.
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "axi_dataset_ctrl:/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "axi_dataset_ctrl:/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "axi_dataset_ctrl:/bank_a_mem_reg"
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "axi_dataset_ctrl:/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "axi_dataset_ctrl:/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "axi_dataset_ctrl:/bank_a_mem_reg"
+INFO: [Synth 8-3971] The signal "axi_dataset_ctrl:/bank_a_mem_reg" was recognized as a true dual port RAM template.
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 RD_IDLE |                             0001 |                              000
+                RD_START |                             0010 |                              001
+                 RD_READ |                             0100 |                              010
+                 RD_DONE |                             1000 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'readout_state_reg' using encoding 'one-hot' in module 'waveform_buffer'
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 36 for RAM "xpm_memory_base:/gen_wr_a.gen_word_narrow.mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 28 for RAM "xpm_memory_base:/gen_wr_a.gen_word_narrow.mem_reg"
+INFO: [Synth 8-5552] Implemented safe state 'default_state' for state register 'gen_rst_ic.curr_wrst_state_reg' in module 'xpm_fifo_rst__xdcDup__1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+               WRST_IDLE |                            00001 |                              000
+                 WRST_IN |                            00010 |                              010
+                WRST_OUT |                            00100 |                              111
+               WRST_EXIT |                            01000 |                              110
+            WRST_GO2IDLE |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_rst_ic.curr_wrst_state_reg' using encoding 'one-hot' in module 'xpm_fifo_rst__xdcDup__1'
+INFO: [Synth 8-5552] Implemented safe state 'default_state' for state register 'gen_rst_ic.curr_rrst_state_reg' in module 'xpm_fifo_rst__xdcDup__1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+               RRST_IDLE |                               00 |                               00
+                 RRST_IN |                               01 |                               10
+                RRST_OUT |                               10 |                               11
+               RRST_EXIT |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_rst_ic.curr_rrst_state_reg' using encoding 'sequential' in module 'xpm_fifo_rst__xdcDup__1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 invalid |                               00 |                               00
+            stage1_valid |                               01 |                               10
+       both_stages_valid |                               10 |                               11
+            stage2_valid |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_fwft.curr_fwft_state_reg' using encoding 'sequential' in module 'xpm_fifo_base'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 ST_IDLE |                              000 |                              000
+             ST_RST_HOLD |                              001 |                              001
+             ST_RST_WAIT |                              010 |                              010
+               ST_ACTIVE |                              011 |                              011
+                ST_DRAIN |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'axi_state_reg' using encoding 'sequential' in module 'axi_fb_overlay'
+INFO: [Synth 8-5552] Implemented safe state 'default_state' for state register 'gen_rst_ic.curr_wrst_state_reg' in module 'xpm_fifo_rst'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+               WRST_IDLE |                            00001 |                              000
+                 WRST_IN |                            00010 |                              010
+                WRST_OUT |                            00100 |                              111
+               WRST_EXIT |                            01000 |                              110
+            WRST_GO2IDLE |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_rst_ic.curr_wrst_state_reg' using encoding 'one-hot' in module 'xpm_fifo_rst'
+INFO: [Synth 8-5552] Implemented safe state 'default_state' for state register 'gen_rst_ic.curr_rrst_state_reg' in module 'xpm_fifo_rst'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+               RRST_IDLE |                               00 |                               00
+                 RRST_IN |                               01 |                               10
+                RRST_OUT |                               10 |                               11
+               RRST_EXIT |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_rst_ic.curr_rrst_state_reg' using encoding 'sequential' in module 'xpm_fifo_rst'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 invalid |                               00 |                               00
+            stage1_valid |                               01 |                               10
+       both_stages_valid |                               10 |                               11
+            stage2_valid |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_fwft.curr_fwft_state_reg' using encoding 'sequential' in module 'xpm_fifo_base__parameterized0'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:34 ; elapsed = 00:00:41 . Memory (MB): peak = 3112.965 ; gain = 1364.727
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 5     
+	   6 Input   32 Bit       Adders := 3     
+	   2 Input   28 Bit       Adders := 1     
+	   2 Input   18 Bit       Adders := 1     
+	   3 Input   17 Bit       Adders := 10    
+	   2 Input   17 Bit       Adders := 2     
+	   2 Input   16 Bit       Adders := 8     
+	   3 Input   16 Bit       Adders := 3     
+	   3 Input   14 Bit       Adders := 4     
+	   2 Input   13 Bit       Adders := 4     
+	   3 Input   13 Bit       Adders := 2     
+	   2 Input   12 Bit       Adders := 541   
+	   4 Input   11 Bit       Adders := 2     
+	   3 Input   11 Bit       Adders := 2     
+	   2 Input   11 Bit       Adders := 1     
+	   3 Input   10 Bit       Adders := 1     
+	   4 Input   10 Bit       Adders := 3     
+	   3 Input    9 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 2     
+	   3 Input    8 Bit       Adders := 3     
+	   2 Input    8 Bit       Adders := 3     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 12    
+	   3 Input    6 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 10    
+	   8 Input    5 Bit       Adders := 3     
+	  10 Input    5 Bit       Adders := 3     
+	  12 Input    5 Bit       Adders := 3     
+	   4 Input    5 Bit       Adders := 5     
+	  11 Input    5 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 3     
+	   8 Input    4 Bit       Adders := 3     
+	   4 Input    4 Bit       Adders := 3     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
+	   4 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     11 Bit         XORs := 2     
+	   2 Input     10 Bit         XORs := 2     
+	   2 Input      5 Bit         XORs := 2     
+	   2 Input      4 Bit         XORs := 2     
+	   4 Input      1 Bit         XORs := 4     
+	   2 Input      1 Bit         XORs := 77    
++---Registers : 
+	               64 Bit    Registers := 2     
+	               60 Bit    Registers := 4     
+	               48 Bit    Registers := 1     
+	               40 Bit    Registers := 3     
+	               36 Bit    Registers := 1     
+	               32 Bit    Registers := 42    
+	               24 Bit    Registers := 1     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 563   
+	               13 Bit    Registers := 7     
+	               12 Bit    Registers := 281   
+	               11 Bit    Registers := 13    
+	               10 Bit    Registers := 17    
+	                9 Bit    Registers := 5     
+	                8 Bit    Registers := 2053  
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 27    
+	                5 Bit    Registers := 21    
+	                4 Bit    Registers := 15    
+	                3 Bit    Registers := 4     
+	                2 Bit    Registers := 168   
+	                1 Bit    Registers := 130   
++---RAMs : 
+	             128K Bit	(4096 X 32 bit)          RAMs := 2     
+	              64K Bit	(1024 X 64 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   60 Bit        Muxes := 1     
+	   2 Input   48 Bit        Muxes := 1     
+	   4 Input   48 Bit        Muxes := 1     
+	   2 Input   36 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 14    
+	   4 Input   32 Bit        Muxes := 1     
+	   3 Input   32 Bit        Muxes := 2     
+	   5 Input   32 Bit        Muxes := 1     
+	   2 Input   28 Bit        Muxes := 1     
+	   9 Input   24 Bit        Muxes := 2     
+	   2 Input   24 Bit        Muxes := 7     
+	   4 Input   24 Bit        Muxes := 2     
+	   2 Input   17 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 16    
+	   4 Input   16 Bit        Muxes := 6     
+	   3 Input   16 Bit        Muxes := 3     
+	  33 Input   16 Bit        Muxes := 1     
+	   5 Input   16 Bit        Muxes := 2     
+	   2 Input   13 Bit        Muxes := 5     
+	   2 Input   12 Bit        Muxes := 35    
+	   4 Input   10 Bit        Muxes := 1     
+	   5 Input   10 Bit        Muxes := 3     
+	   2 Input   10 Bit        Muxes := 9     
+	   2 Input    8 Bit        Muxes := 7     
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 17    
+	   4 Input    6 Bit        Muxes := 6     
+	   3 Input    6 Bit        Muxes := 1     
+	   5 Input    6 Bit        Muxes := 1     
+	   4 Input    5 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 32    
+	   6 Input    5 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 4     
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 474   
+	   4 Input    2 Bit        Muxes := 17    
+	   5 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 2025  
+	   4 Input    1 Bit        Muxes := 24    
+	   3 Input    1 Bit        Muxes := 9     
+	   5 Input    1 Bit        Muxes := 21    
+	   6 Input    1 Bit        Muxes := 4     
+	   7 Input    1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP beacon_r20, operation Mode is: A*B.
+DSP Report: operator beacon_r20 is absorbed into DSP beacon_r20.
+DSP Report: Generating DSP beacon_r2, operation Mode is: PCIN+A*B.
+DSP Report: operator beacon_r2 is absorbed into DSP beacon_r2.
+DSP Report: operator beacon_r20 is absorbed into DSP beacon_r2.
+WARNING: [Synth 8-3917] design zcu104_hdmi_top has port TX_EN_OUT driven by constant 1
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-3971] The signal "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg" was recognized as a true dual port RAM template.
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-3971] The signal "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg" was recognized as a true dual port RAM template.
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 36 for RAM "i_0/\u_fb_overlay/u_fb_fifo /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst /gen_wr_a.gen_word_narrow.mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 28 for RAM "i_0/\u_fb_overlay/u_fb_fifo /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst /gen_wr_a.gen_word_narrow.mem_reg"
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+DSP Report: Generating DSP p2_psi4, operation Mode is: A*B.
+DSP Report: operator p2_psi4 is absorbed into DSP p2_psi4.
+DSP Report: Generating DSP p2_psi3, operation Mode is: PCIN-A*B.
+DSP Report: operator p2_psi3 is absorbed into DSP p2_psi3.
+DSP Report: operator p2_psi4 is absorbed into DSP p2_psi3.
+DSP Report: Generating DSP acc00, operation Mode is: A*B.
+DSP Report: operator acc00 is absorbed into DSP acc00.
+DSP Report: Generating DSP acc00, operation Mode is: C+A*B.
+DSP Report: operator acc00 is absorbed into DSP acc00.
+DSP Report: operator acc00 is absorbed into DSP acc00.
+DSP Report: Generating DSP acc10, operation Mode is: A*B.
+DSP Report: operator acc10 is absorbed into DSP acc10.
+DSP Report: Generating DSP acc10, operation Mode is: C+A*B.
+DSP Report: operator acc10 is absorbed into DSP acc10.
+DSP Report: operator acc10 is absorbed into DSP acc10.
+DSP Report: Generating DSP acc20, operation Mode is: A*B.
+DSP Report: operator acc20 is absorbed into DSP acc20.
+DSP Report: Generating DSP acc20, operation Mode is: C+A*B.
+DSP Report: operator acc20 is absorbed into DSP acc20.
+DSP Report: operator acc20 is absorbed into DSP acc20.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_waveform_buffer/\cap_state_reg[2][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_waveform_buffer/\cap_state_reg[3][1] )
+INFO: [Synth 8-3886] merging instance 'second_timer_reg[28]' (FDC) to 'second_timer_reg[31]'
+INFO: [Synth 8-3886] merging instance 'second_timer_reg[29]' (FDC) to 'second_timer_reg[31]'
+INFO: [Synth 8-3886] merging instance 'second_timer_reg[30]' (FDC) to 'second_timer_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\second_timer_reg[31] )
+DSP Report: Generating DSP acc0, operation Mode is: C+A*B.
+DSP Report: operator acc0 is absorbed into DSP acc0.
+DSP Report: operator acc1 is absorbed into DSP acc0.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_bandpass_fir/\fsm_state_reg[2] )
+INFO: [Synth 8-3886] merging instance 'prev_y3_reg[9]' (FDCE) to 'prev_y2_reg[9]'
+INFO: [Synth 8-3886] merging instance 'prev_y3_reg[10]' (FDCE) to 'prev_y2_reg[9]'
+INFO: [Synth 8-3886] merging instance 'prev_y3_reg[11]' (FDCE) to 'prev_y2_reg[9]'
+INFO: [Synth 8-3886] merging instance 'prev_y2_reg[9]' (FDCE) to 'prev_y2_reg[10]'
+INFO: [Synth 8-3886] merging instance 'prev_y2_reg[10]' (FDCE) to 'prev_y2_reg[11]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\prev_y2_reg[11] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:00 ; elapsed = 00:01:24 . Memory (MB): peak = 3112.965 ; gain = 1364.727
+---------------------------------------------------------------------------------
+ Sort Area is spike_sort_pipeline__GB0 p2_psi4_0 : 0 0 : 1937 4096 : Used 1 time 0
+ Sort Area is spike_sort_pipeline__GB0 p2_psi4_0 : 0 1 : 2159 4096 : Used 1 time 0
+ Sort Area is spike_sort_pipeline__GB1 acc0_0 : 0 0 : 2422 2422 : Used 1 time 0
+ Sort Area is dashboard_renderer__GC0 beacon_r20_0 : 0 0 : 1049 2169 : Used 1 time 0
+ Sort Area is dashboard_renderer__GC0 beacon_r20_0 : 0 1 : 1120 2169 : Used 1 time 0
+ Sort Area is spike_sort_pipeline__GB0 acc00_5 : 0 0 : 1141 1141 : Used 1 time 0
+ Sort Area is spike_sort_pipeline__GB0 acc10_8 : 0 0 : 1141 1141 : Used 1 time 0
+ Sort Area is spike_sort_pipeline__GB0 acc20_a : 0 0 : 1141 1141 : Used 1 time 0
+ Sort Area is spike_sort_pipeline__GB0 acc00_3 : 0 0 : 1007 1007 : Used 1 time 0
+ Sort Area is spike_sort_pipeline__GB0 acc10_7 : 0 0 : 1007 1007 : Used 1 time 0
+ Sort Area is spike_sort_pipeline__GB0 acc20_9 : 0 0 : 1007 1007 : Used 1 time 0
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++----------------+-------------+---------------+----------------+
+|Module Name     | RTL Object  | Depth x Width | Implemented As | 
++----------------+-------------+---------------+----------------+
+|spike_gen       | spike_rom_2 | 32x15         | LUT            | 
+|spike_gen       | spike_rom_1 | 32x15         | LUT            | 
+|bandpass_fir    | coeff_rom   | 32x17         | LUT            | 
+|feature_extract | mean_wf     | 32x14         | LUT            | 
+|feature_extract | W0          | 32x9          | LUT            | 
+|feature_extract | W1          | 32x9          | LUT            | 
+|feature_extract | W2          | 32x9          | LUT            | 
++----------------+-------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name                                                                                           | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|i_0/\u_fb_overlay/u_fb_fifo /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 64(NO_CHANGE)    | W |   | 1 K x 64(NO_CHANGE)    |   | R | Port A and B     | 0      | 2      | 1,1             | 
++------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++---------------------------------------------------------------------------------------------------------------+----------------------------------+----------------+----------------------+---------------+
+|Module Name                                                                                                    | RTL Object                       | Inference      | Size (Depth x Width) | Primitives    | 
++---------------------------------------------------------------------------------------------------------------+----------------------------------+----------------+----------------------+---------------+
+|u_hdmi_gth_txi_11/u_tmds_gearbox_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | User Attribute | 16 x 60              | RAM32M16 x 5  | 
++---------------------------------------------------------------------------------------------------------------+----------------------------------+----------------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name     | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|telemetry_hud   | A*B         | 12     | 12     | -      | -      | 24     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|telemetry_hud   | PCIN+A*B    | 12     | 12     | -      | -      | 24     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|neo_detector    | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|neo_detector    | PCIN-A*B    | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|feature_extract | A*B         | 17     | 9      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|feature_extract | C+A*B       | 17     | 9      | 40     | -      | 40     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|feature_extract | A*B         | 17     | 9      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|feature_extract | C+A*B       | 17     | 9      | 40     | -      | 40     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|feature_extract | A*B         | 17     | 9      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|feature_extract | C+A*B       | 17     | 9      | 40     | -      | 40     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|bandpass_fir    | C+A*B       | 17     | 17     | 48     | -      | 48     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:06 ; elapsed = 00:01:39 . Memory (MB): peak = 3112.965 ; gain = 1364.727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5556] The block RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg" may be mapped as a cascade chain, because it is not timing critical.
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg"
+INFO: [Synth 8-3971] The signal "zcu104_hdmi_top/u_dataset_ctrl/bank_b_mem_reg" was recognized as a true dual port RAM template.
+INFO: [Synth 8-5556] The block RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg" may be mapped as a cascade chain, because it is not timing critical.
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-5555] Implemented Block Ram Cascade chain of height 2 and width 18 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 9 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 5 for RAM "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg"
+INFO: [Synth 8-3971] The signal "zcu104_hdmi_top/u_dataset_ctrl/bank_a_mem_reg" was recognized as a true dual port RAM template.
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:45 ; elapsed = 00:03:20 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|Module Name                                                                                           | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | Cascade Heights | 
++------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+|i_0/\u_fb_overlay/u_fb_fifo /\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | 1 K x 64(NO_CHANGE)    | W |   | 1 K x 64(NO_CHANGE)    |   | R | Port A and B     | 0      | 2      | 1,1             | 
++------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+-----------------+
+
+
+Distributed RAM: Final Mapping Report
++---------------------------------------------------------------------------------------------------------------+----------------------------------+----------------+----------------------+---------------+
+|Module Name                                                                                                    | RTL Object                       | Inference      | Size (Depth x Width) | Primitives    | 
++---------------------------------------------------------------------------------------------------------------+----------------------------------+----------------+----------------------+---------------+
+|u_hdmi_gth_txi_11/u_tmds_gearbox_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | User Attribute | 16 x 60              | RAM32M16 x 5  | 
++---------------------------------------------------------------------------------------------------------------+----------------------------------+----------------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_b_mem_reg_1_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_b_mem_reg_1_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_b_mem_reg_1_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_b_mem_reg_2_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_b_mem_reg_2_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_b_mem_reg_2_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_a_mem_reg_1_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_a_mem_reg_1_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_a_mem_reg_1_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_a_mem_reg_2_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_a_mem_reg_2_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/u_dataset_ctrl/bank_a_mem_reg_2_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:86]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:86]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:87]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/neo_detector.v:85]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:125]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:126]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/feature_extract.v:127]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/spike_sorting/bandpass_fir.v:131]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/hdmi/hdmi_timing_gen.v:43]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/src/hdmi/hdmi_timing_gen.v:43]
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:59 ; elapsed = 00:03:46 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_b_mem_reg_1_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_b_mem_reg_1_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_b_mem_reg_1_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_b_mem_reg_2_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_b_mem_reg_2_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_b_mem_reg_2_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_a_mem_reg_1_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_a_mem_reg_1_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_a_mem_reg_1_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_a_mem_reg_2_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_a_mem_reg_2_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_dataset_ctrl/bank_a_mem_reg_2_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:08 ; elapsed = 00:03:56 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:08 ; elapsed = 00:03:56 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:11 ; elapsed = 00:04:00 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:12 ; elapsed = 00:04:00 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:12 ; elapsed = 00:04:01 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:03:12 ; elapsed = 00:04:01 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++----------------+-----------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name     | RTL Name                                                  | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++----------------+-----------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|zcu104_hdmi_top | u_neural_spike_top/u_pipeline/u_spike_gen/lfsr_reg[3][31] | 7      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|zcu104_hdmi_top | u_neural_spike_top/u_pipeline/u_spike_gen/lfsr_reg[3][16] | 6      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|zcu104_hdmi_top | u_neural_spike_top/u_pipeline/u_spike_gen/lfsr_reg[1][21] | 5      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|zcu104_hdmi_top | u_neural_spike_top/u_pipeline/u_spike_gen/lfsr_reg[0][28] | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
++----------------+-----------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name     | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|bandpass_fir    | C+A*B       | 30     | 18     | 48     | -      | 48     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|feature_extract | A*B         | 30     | 18     | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|feature_extract | C+A*B       | 30     | 18     | 40     | -      | 40     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|feature_extract | A*B         | 30     | 18     | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|feature_extract | C+A*B       | 30     | 18     | 40     | -      | 40     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|feature_extract | A*B         | 30     | 18     | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|feature_extract | C+A*B       | 30     | 18     | 40     | -      | 40     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|neo_detector    | A*B         | 30     | 18     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|neo_detector    | PCIN-(A*B)  | 30     | 18     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|telemetry_hud   | A*B         | 11     | 11     | -      | -      | 24     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|telemetry_hud   | PCIN+A*B    | 10     | 10     | -      | -      | 24     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+------------------------------------+----------+
+|      |BlackBox name                       |Instances |
++------+------------------------------------+----------+
+|1     |neural_spike_bd_xbar_0              |         1|
+|2     |neural_spike_bd_auto_pc_0           |         1|
+|3     |neural_spike_bd_fmch_axi_iic_0      |         1|
+|4     |neural_spike_bd_hdmi_ctrl_gpio_0    |         1|
+|5     |neural_spike_bd_rst_ps8_0_100M_0    |         1|
+|6     |neural_spike_bd_zynq_ultra_ps_e_0_0 |         1|
+|7     |gt_hdmi_tx                          |         1|
++------+------------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------------+------+
+|      |Cell                              |Count |
++------+----------------------------------+------+
+|1     |gt_hdmi_tx                        |     1|
+|2     |neural_spike_bd_auto_pc           |     1|
+|3     |neural_spike_bd_fmch_axi_iic      |     1|
+|4     |neural_spike_bd_hdmi_ctrl_gpio    |     1|
+|5     |neural_spike_bd_rst_ps8_0_100M    |     1|
+|6     |neural_spike_bd_xbar              |     1|
+|7     |neural_spike_bd_zynq_ultra_ps_e_0 |     1|
+|8     |BUFG                              |     4|
+|9     |CARRY8                            |   760|
+|10    |DSP_ALU                           |    11|
+|11    |DSP_A_B_DATA                      |    11|
+|12    |DSP_C_DATA                        |    11|
+|14    |DSP_MULTIPLIER                    |    11|
+|15    |DSP_M_DATA                        |    11|
+|16    |DSP_OUTPUT                        |    11|
+|17    |DSP_PREADD                        |    11|
+|18    |DSP_PREADD_DATA                   |    11|
+|19    |IBUFDS_GTE4                       |     1|
+|20    |LUT1                              |   123|
+|21    |LUT2                              |  1680|
+|22    |LUT3                              |  1874|
+|23    |LUT4                              |  3626|
+|24    |LUT5                              |  5120|
+|25    |LUT6                              | 12603|
+|26    |MMCME4_BASE                       |     2|
+|27    |MUXF7                             |  3504|
+|28    |MUXF8                             |  1044|
+|29    |ODDRE1                            |     1|
+|30    |RAM32M                            |     1|
+|31    |RAM32M16                          |     4|
+|32    |RAMB36E2                          |    18|
+|36    |SRL16E                            |     4|
+|37    |FDCE                              |  2770|
+|38    |FDPE                              |   319|
+|39    |FDRE                              | 26559|
+|40    |FDSE                              |   500|
+|41    |IBUF                              |     7|
+|42    |IOBUF                             |     2|
+|43    |OBUF                              |    15|
+|44    |OBUFDS                            |     1|
++------+----------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:12 ; elapsed = 00:04:01 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:50 ; elapsed = 00:03:53 . Memory (MB): peak = 4325.562 ; gain = 2059.336
+Synthesis Optimization Complete : Time (s): cpu = 00:03:12 ; elapsed = 00:04:09 . Memory (MB): peak = 4325.562 ; gain = 2577.324
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.277 . Memory (MB): peak = 4325.562 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 5341 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell u_dataset_ctrl/bank_a_mem_reg_2_bram_0 has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell u_dataset_ctrl/bank_a_mem_reg_2_bram_1 has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell u_dataset_ctrl/bank_a_mem_reg_2_bram_2 has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell u_dataset_ctrl/bank_a_mem_reg_2_bram_3 has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell u_dataset_ctrl/bank_b_mem_reg_2_bram_0 has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell u_dataset_ctrl/bank_b_mem_reg_2_bram_1 has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell u_dataset_ctrl/bank_b_mem_reg_2_bram_2 has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell u_dataset_ctrl/bank_b_mem_reg_2_bram_3 has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 4325.562 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 33 instances were transformed.
+  BUFG => BUFGCE: 4 instances
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 11 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 7 instances
+  IOBUF => IOBUF (IBUFCTRL, INBUF, OBUFT): 2 instances
+  MMCME4_BASE => MMCME4_ADV: 2 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUF(x2)): 1 instance 
+  ODDRE1 => OSERDESE3: 1 instance 
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1 instance 
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 4 instances
+
+Synth Design complete | Checksum: 4e26e31f
+INFO: [Common 17-83] Releasing license: Synthesis
+302 Infos, 263 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:23 ; elapsed = 00:04:40 . Memory (MB): peak = 4325.562 ; gain = 3699.410
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.123 . Memory (MB): peak = 4325.562 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/523EC0001_Sohan/Final_Project/Neural_Spike_2/Neural_Spike_2.runs/synth_1/zcu104_hdmi_top.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:07 ; elapsed = 00:00:12 . Memory (MB): peak = 4325.562 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_utilization -file zcu104_hdmi_top_utilization_synth.rpt -pb zcu104_hdmi_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 16 12:57:22 2026...

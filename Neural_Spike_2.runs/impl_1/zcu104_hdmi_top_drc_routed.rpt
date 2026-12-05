@@ -1,0 +1,258 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date         : Mon Nov 16 13:06:44 2026
+| Host         : DESKTOP-1F5G67C running 64-bit major release  (build 9200)
+| Command      : report_drc -file zcu104_hdmi_top_drc_routed.rpt -pb zcu104_hdmi_top_drc_routed.pb -rpx zcu104_hdmi_top_drc_routed.rpx
+| Design       : zcu104_hdmi_top
+| Device       : xczu7ev-ffvc1156-2-e
+| Speed File   : -2
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 44
++--------+----------+------------------------+------------+
+| Rule   | Severity | Description            | Violations |
++--------+----------+------------------------+------------+
+| DPIP-2 | Warning  | Input pipelining       | 26         |
+| DPOP-3 | Warning  | PREG Output pipelining | 9          |
+| DPOP-4 | Warning  | MREG Output pipelining | 9          |
++--------+----------+------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-2#1 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0 input u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#2 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0 input u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#3 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0 input u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#4 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00 input u_neural_spike_top/u_pipeline/u_feature_extract/acc00/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#5 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00 input u_neural_spike_top/u_pipeline/u_feature_extract/acc00/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#6 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#7 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#8 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#9 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10 input u_neural_spike_top/u_pipeline/u_feature_extract/acc10/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#10 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10 input u_neural_spike_top/u_pipeline/u_feature_extract/acc10/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#11 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#12 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#13 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#14 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20 input u_neural_spike_top/u_pipeline/u_feature_extract/acc20/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#15 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20 input u_neural_spike_top/u_pipeline/u_feature_extract/acc20/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#16 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#17 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#18 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0 input u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#19 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi3 input u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi3/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#20 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi3 input u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi3/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#21 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi4 input u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi4/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#22 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi4 input u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi4/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#23 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r2 input u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r2/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#24 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r2 input u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#25 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r20 input u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r20/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#26 Warning
+Input pipelining  
+DSP u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r20 input u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r20/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-3#1 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0 output u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#2 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00 output u_neural_spike_top/u_pipeline/u_feature_extract/acc00/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#3 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0 output u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#4 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10 output u_neural_spike_top/u_pipeline/u_feature_extract/acc10/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#5 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0 output u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#6 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20 output u_neural_spike_top/u_pipeline/u_feature_extract/acc20/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#7 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0 output u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#8 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi3 output u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi3/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#9 Warning
+PREG Output pipelining  
+DSP u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r2 output u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-4#1 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0 multiplier stage u_neural_spike_top/u_pipeline/u_bandpass_fir/acc0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#2 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00 multiplier stage u_neural_spike_top/u_pipeline/u_feature_extract/acc00/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#3 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0 multiplier stage u_neural_spike_top/u_pipeline/u_feature_extract/acc00__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#4 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10 multiplier stage u_neural_spike_top/u_pipeline/u_feature_extract/acc10/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#5 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0 multiplier stage u_neural_spike_top/u_pipeline/u_feature_extract/acc10__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#6 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20 multiplier stage u_neural_spike_top/u_pipeline/u_feature_extract/acc20/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#7 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0 multiplier stage u_neural_spike_top/u_pipeline/u_feature_extract/acc20__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#8 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi3 multiplier stage u_neural_spike_top/u_pipeline/u_neo_detector/p2_psi3/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#9 Warning
+MREG Output pipelining  
+DSP u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r2 multiplier stage u_neural_spike_top/u_renderer/u_telemetry_hud/beacon_r2/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+
